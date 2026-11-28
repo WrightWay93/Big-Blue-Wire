@@ -1,0 +1,346 @@
+{
+  "about": "ESPN news pull for the Giants, as listed in v0's 'Sources that update Big Blue Wire' PDF (pulled Fri Nov 20, 2026). Titles and links only. 'v0' is what v0 did; 'expected' is what the rebuild's relevance filter and clustering must do (tests for B14, B15 and clustering).",
+  "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?team=nyg&limit=20",
+  "pulledAt": "2026-11-20",
+  "checks": {
+    "v0Kept": 4,
+    "rebuildKeeps": 7,
+    "clusters": {
+      "skattebo-backflips": [
+        "50524576",
+        "50531780"
+      ]
+    },
+    "mustStaySeparate": [
+      [
+        "50536967",
+        "50491685"
+      ]
+    ]
+  },
+  "items": [
+    {
+      "espnId": "50522208",
+      "type": "Story",
+      "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "published": "2026-11-20T11:41:43Z",
+      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50536967",
+      "type": "Media",
+      "byline": null,
+      "published": "2026-11-20T03:05:00Z",
+      "title": "Will J.J. McCarthy be able to stand against the Jaguars",
+      "url": "https://www.espn.com/video/clip/_/id/50536967/will-jj-mccarthy-able-stand-jaguars",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Names a Giants player in full (J.J. McCarthy); the title never says 'Giants' (B14)"
+      }
+    },
+    {
+      "espnId": "50514892",
+      "type": "Story",
+      "byline": "Anthony Gharib",
+      "published": "2026-11-20T01:40:33Z",
+      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
+      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50535179",
+      "type": "Story",
+      "byline": "ESPN Staff",
+      "published": "2026-11-20T01:01:16Z",
+      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
+      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50532979",
+      "type": "Preview",
+      "byline": null,
+      "published": "2026-11-19T21:25:07Z",
+      "title": "Jaguars visit the Giants in a matchup of two unexpected division leaders",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873069",
+      "v0": {
+        "kept": false,
+        "reason": "the link is not https"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Says 'Giants'; the link is http, so upgrade it to https instead of dropping it (B15)",
+        "url": "https://www.espn.com/nfl/preview?gameId=401873069"
+      }
+    },
+    {
+      "espnId": "50531780",
+      "type": "Media",
+      "byline": null,
+      "published": "2026-11-19T16:14:49Z",
+      "title": "'Protect yourself': Stephen A. implores Skattebo to end backflips",
+      "url": "https://www.espn.com/video/clip/_/id/50531780/stephen-implores-skattebo-end-backflips",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Names a Giants player by a surname unique on the roster (Skattebo) (B14)",
+        "cluster": "skattebo-backflips"
+      }
+    },
+    {
+      "espnId": "50520404",
+      "type": "Story",
+      "byline": "NFL Nation",
+      "published": "2026-11-19T17:37:25Z",
+      "title": "Midseason reports on every NFL team's offensive coordinator, playcaller",
+      "url": "https://www.espn.com/nfl/story/_/id/50520404/nfl-offensive-coordinators-playcallers-midseason-report",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50524576",
+      "type": "HeadlineNews",
+      "byline": "Jordan Raanan",
+      "published": "2026-11-18T23:13:37Z",
+      "title": "Giants RB Cam Skattebo to nix backflips in wake of Aidan Hutchinson's injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50524576/rb-skattebo-nix-backflips-wake-hutchinson-injury",
+      "v0": {
+        "kept": true,
+        "placed": "News and The Wire · News"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Says 'Giants' (v0 kept it too)",
+        "cluster": "skattebo-backflips"
+      }
+    },
+    {
+      "espnId": "50523885",
+      "type": "Media",
+      "byline": null,
+      "published": "2026-11-18T21:06:33Z",
+      "title": "Giants schedule turns tough",
+      "url": "https://www.espn.com/video/clip/_/id/50523885/giants-schedule-turns-tough",
+      "v0": {
+        "kept": true,
+        "placed": "News and The Wire · News"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Says 'Giants' (v0 kept it too)"
+      }
+    },
+    {
+      "espnId": "50520649",
+      "type": "Media",
+      "byline": null,
+      "published": "2026-11-18T14:39:57Z",
+      "title": "Kyle Brandt dismisses notion Jags will blow out Giants on Sunday",
+      "url": "https://www.espn.com/video/clip/_/id/50520649/kyle-brandt-dismisses-notion-jags-blow-giants-sunday",
+      "v0": {
+        "kept": true,
+        "placed": "News and The Wire · News"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Says 'Giants' (v0 kept it too)"
+      }
+    },
+    {
+      "espnId": "50502243",
+      "type": "Story",
+      "byline": "Jordan Reid",
+      "published": "2026-11-18T17:51:58Z",
+      "title": "2027 NFL mock draft: Reid's midseason first-round predictions for all 32 picks",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50502243/2027-nfl-mock-draft-reid-midseason-32-first-round-predictions",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50501650",
+      "type": "Story",
+      "byline": "ESPN",
+      "published": "2026-11-18T19:39:37Z",
+      "title": "NFL Week 11 betting odds: Lines and totals for every game",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50503226",
+      "type": "Story",
+      "byline": "NFL Nation",
+      "published": "2026-11-17T20:45:39Z",
+      "title": "NFL Power Rankings: Stacking all 32 teams for Week 11, plus non-QB MVPs",
+      "url": "https://www.espn.com/nfl/story/_/id/50503226/nfl-power-rankings-week-11-non-quarterback-mvps-midseason",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "49794361",
+      "type": "Story",
+      "byline": "ESPN staff",
+      "published": "2026-11-17T11:41:00Z",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick, more",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50465223",
+      "type": "Story",
+      "byline": "ESPN Staff",
+      "published": "2026-11-16T23:53:27Z",
+      "title": "Kyle Hamilton rocks Christmas sweater ahead of 'MNF,' leads NFL Week 10 arrivals",
+      "url": "https://www.espn.com/nfl/story/_/id/50465223/nfl-week-10-fashionable-arrivals",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "49545945",
+      "type": "Story",
+      "byline": "Sarah Barshop",
+      "published": "2026-11-17T15:19:53Z",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50491685",
+      "type": "Story",
+      "byline": "Jordan Raanan",
+      "published": "2026-11-16T13:37:56Z",
+      "title": "Giants QB J.J. McCarthy's growth is showing in the numbers",
+      "url": "https://www.espn.com/nfl/story/_/id/50491685/new-york-giants-qb-jj-mccarthy-growth-showing-week-10",
+      "v0": {
+        "kept": true,
+        "placed": "News and The Wire · News"
+      },
+      "expected": {
+        "keep": true,
+        "rule": "Says 'Giants' (v0 kept it too)"
+      }
+    },
+    {
+      "espnId": "50489998",
+      "type": "Story",
+      "byline": "NFL Nation",
+      "published": "2026-11-16T05:24:51Z",
+      "title": "Week 10 NFL highlights: Best plays, moments, touchdowns, more",
+      "url": "https://www.espn.com/nfl/story/_/id/50489998/week-10-highlights-sunday-best-plays-touchdowns-2026",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "50463347",
+      "type": "Story",
+      "byline": "Seth Walder",
+      "published": "2026-11-16T16:21:08Z",
+      "title": "NFL playoff chance tiers: Where all 32 teams fit in 2026 postseason picture",
+      "url": "https://www.espn.com/nfl/story/_/id/50463347/2026-nfl-playoffs-chances-odds-tiers-32-teams-nfc-afc",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    },
+    {
+      "espnId": "39286200",
+      "type": "Story",
+      "byline": "Alex Kennedy and Keith Jenkins",
+      "published": "2026-11-15T22:37:16Z",
+      "title": "Who are the winningest NFL coaches of all time?",
+      "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
+      "v0": {
+        "kept": false,
+        "reason": "the headline does not say Giants"
+      },
+      "expected": {
+        "keep": false,
+        "rule": "League-wide item: no Giants team name, roster name or coach in the title"
+      }
+    }
+  ]
+}

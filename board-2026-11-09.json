@@ -1,0 +1,2475 @@
+{
+  "source": "live",
+  "fetchedAt": "Nov 9, 12:13 AM EST",
+  "record": "5-2-1",
+  "place": "",
+  "coach": "John Harbaugh",
+  "next": {
+    "week": "Week 10",
+    "opponent": "Commanders",
+    "side": "Home",
+    "when": "Thu, Nov 12",
+    "network": "Prime Video",
+    "venue": "MetLife Stadium",
+    "state": "pre",
+    "detail": "11/12 - 8:15 PM EST",
+    "giantsScore": "",
+    "oppScore": "",
+    "oppRecord": "2-5-1",
+    "line": "vs Commanders",
+    "spread": "",
+    "total": ""
+  },
+  "last": {
+    "line": "Giants 19–11",
+    "label": "Week 9 · Sun, Nov 8",
+    "note": "Win · at Eagles"
+  },
+  "schedule": [
+    {
+      "id": "401872930",
+      "week": "1",
+      "date": "Sun, Sep 13",
+      "opponent": "Cowboys",
+      "where": "Home",
+      "state": "post",
+      "detail": "Final",
+      "result": "28–20",
+      "outcome": "W",
+      "network": "NBC",
+      "kickoff": "2026-09-14T00:20Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "4-5"
+    },
+    {
+      "id": "401872947",
+      "week": "2",
+      "date": "Mon, Sep 21",
+      "opponent": "Rams",
+      "where": "Away",
+      "state": "post",
+      "detail": "Final",
+      "result": "6–28",
+      "outcome": "L",
+      "network": "ESPN",
+      "kickoff": "2026-09-22T00:15Z",
+      "air": "TV",
+      "venue": "SoFi Stadium",
+      "oppRecord": "5-4"
+    },
+    {
+      "id": "401872956",
+      "week": "3",
+      "date": "Sun, Sep 27",
+      "opponent": "Titans",
+      "where": "Home",
+      "state": "post",
+      "detail": "Final",
+      "result": "12–7",
+      "outcome": "W",
+      "network": "CBS",
+      "kickoff": "2026-09-27T17:00Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "1-7"
+    },
+    {
+      "id": "401872966",
+      "week": "4",
+      "date": "Sun, Oct 4",
+      "opponent": "Cardinals",
+      "where": "Home",
+      "state": "post",
+      "detail": "Final",
+      "result": "36–24",
+      "outcome": "W",
+      "network": "CBS",
+      "kickoff": "2026-10-04T17:00Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "3-6"
+    },
+    {
+      "id": "401872988",
+      "week": "5",
+      "date": "Sun, Oct 11",
+      "opponent": "Commanders",
+      "where": "Away",
+      "state": "post",
+      "detail": "Final/OT",
+      "result": "27–27",
+      "outcome": "L",
+      "network": "Fox",
+      "kickoff": "2026-10-11T17:00Z",
+      "air": "TV",
+      "venue": "Northwest Stadium",
+      "oppRecord": "2-5-1"
+    },
+    {
+      "id": "401873000",
+      "week": "6",
+      "date": "Sun, Oct 18",
+      "opponent": "Saints",
+      "where": "Home",
+      "state": "post",
+      "detail": "Final",
+      "result": "27–34",
+      "outcome": "L",
+      "network": "Fox",
+      "kickoff": "2026-10-18T17:00Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "3-5"
+    },
+    {
+      "id": "401873016",
+      "week": "7",
+      "date": "Sun, Oct 25",
+      "opponent": "Texans",
+      "where": "Away",
+      "state": "post",
+      "detail": "Final/OT",
+      "result": "27–21",
+      "outcome": "W",
+      "network": "Fox",
+      "kickoff": "2026-10-25T17:00Z",
+      "air": "TV",
+      "venue": "Reliant Stadium",
+      "oppRecord": "3-5"
+    },
+    {
+      "id": "bye-8",
+      "week": "8",
+      "date": "Bye",
+      "opponent": "Bye",
+      "where": "Bye",
+      "state": "bye",
+      "detail": "Off"
+    },
+    {
+      "id": "401873044",
+      "week": "9",
+      "date": "Sun, Nov 8",
+      "opponent": "Eagles",
+      "where": "Away",
+      "state": "post",
+      "detail": "Final",
+      "result": "19–11",
+      "outcome": "W",
+      "network": "Fox",
+      "kickoff": "2026-11-08T18:00Z",
+      "air": "TV",
+      "venue": "Lincoln Financial Field",
+      "oppRecord": "2-7"
+    },
+    {
+      "id": "401873052",
+      "week": "10",
+      "date": "Thu, Nov 12",
+      "opponent": "Commanders",
+      "where": "Home",
+      "state": "pre",
+      "detail": "11/12 - 8:15 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "Prime Video",
+      "kickoff": "2026-11-13T01:15Z",
+      "air": "Streaming",
+      "venue": "MetLife Stadium",
+      "oppRecord": "2-5-1",
+      "current": true
+    },
+    {
+      "id": "401873069",
+      "week": "11",
+      "date": "Sun, Nov 22",
+      "opponent": "Jaguars",
+      "where": "Home",
+      "state": "pre",
+      "detail": "11/22 - 1:00 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "CBS",
+      "kickoff": "2026-11-22T18:00Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "6-2"
+    },
+    {
+      "id": "401873088",
+      "week": "12",
+      "date": "Sun, Nov 29",
+      "opponent": "Colts",
+      "where": "Away",
+      "state": "pre",
+      "detail": "11/29 - 1:00 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "Fox",
+      "kickoff": "2026-11-29T18:00Z",
+      "air": "TV",
+      "venue": "Lucas Oil Stadium",
+      "oppRecord": "2-7"
+    },
+    {
+      "id": "401873095",
+      "week": "13",
+      "date": "Sun, Dec 6",
+      "opponent": "49ers",
+      "where": "Home",
+      "state": "pre",
+      "detail": "12/6 - 1:00 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "Fox",
+      "kickoff": "2026-12-06T18:00Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "7-1"
+    },
+    {
+      "id": "401873121",
+      "week": "14",
+      "date": "Sun, Dec 13",
+      "opponent": "Seahawks",
+      "where": "Away",
+      "state": "pre",
+      "detail": "12/13 - 4:25 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "Fox",
+      "kickoff": "2026-12-13T21:25Z",
+      "air": "TV",
+      "venue": "Lumen Field",
+      "oppRecord": "5-4"
+    },
+    {
+      "id": "401873130",
+      "week": "15",
+      "date": "Sun, Dec 20",
+      "opponent": "Browns",
+      "where": "Home",
+      "state": "pre",
+      "detail": "12/20 - 1:00 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "CBS",
+      "kickoff": "2026-12-20T18:00Z",
+      "air": "TV",
+      "venue": "MetLife Stadium",
+      "oppRecord": "5-4"
+    },
+    {
+      "id": "401873155",
+      "week": "16",
+      "date": "Mon, Dec 28",
+      "opponent": "Lions",
+      "where": "Away",
+      "state": "pre",
+      "detail": "12/28 - 8:15 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "ESPN",
+      "kickoff": "2026-12-29T01:15Z",
+      "air": "TV",
+      "venue": "Ford Field",
+      "oppRecord": "6-2"
+    },
+    {
+      "id": "401873165",
+      "week": "17",
+      "date": "Sun, Jan 3",
+      "opponent": "Cowboys",
+      "where": "Away",
+      "state": "pre",
+      "detail": "1/3 - 1:00 PM EST",
+      "result": null,
+      "outcome": null,
+      "network": "Fox",
+      "kickoff": "2027-01-03T18:00Z",
+      "air": "TV",
+      "venue": "AT&T Stadium",
+      "oppRecord": "4-5"
+    },
+    {
+      "id": "401873182",
+      "week": "18",
+      "date": "Date not locked",
+      "opponent": "Eagles",
+      "where": "Home",
+      "state": "pre",
+      "detail": "TBD",
+      "result": null,
+      "outcome": null,
+      "network": null,
+      "kickoff": null,
+      "air": null,
+      "venue": "MetLife Stadium",
+      "oppRecord": "2-7"
+    }
+  ],
+  "east": [
+    {
+      "team": "Giants",
+      "w": 5,
+      "l": 2,
+      "gp": 8,
+      "pf": 182,
+      "pa": 172,
+      "streak": "W2"
+    },
+    {
+      "team": "Cowboys",
+      "w": 4,
+      "l": 5,
+      "gp": 9,
+      "pf": 246,
+      "pa": 236,
+      "streak": "W1"
+    },
+    {
+      "team": "Commanders",
+      "w": 2,
+      "l": 5,
+      "gp": 8,
+      "pf": 172,
+      "pa": 202,
+      "streak": "L1"
+    },
+    {
+      "team": "Eagles",
+      "w": 2,
+      "l": 7,
+      "gp": 9,
+      "pf": 148,
+      "pa": 221,
+      "streak": "L7"
+    }
+  ],
+  "headlines": [
+    {
+      "id": "https://www.espn.com/video/clip/_/id/50428599/winston-mccarthy-lead-giants-eagles-week-9",
+      "title": "Winston, McCarthy lead Giants past Eagles in Week 9",
+      "dek": "",
+      "time": "Sun, Nov 8, 9:26 PM EST",
+      "href": "https://www.espn.com/video/clip/_/id/50428599/winston-mccarthy-lead-giants-eagles-week-9",
+      "chatter": false,
+      "kind": "News",
+      "image": ""
+    },
+    {
+      "id": "https://www.espn.com/nfl/story/_/id/50427263/giants-qb-jj-mccarthy-says-fine-big-hit-injures-hip",
+      "title": "Giants QB J.J. McCarthy says he'll be fine after big hit injures hip",
+      "dek": "",
+      "time": "Sun, Nov 8, 7:44 PM EST",
+      "href": "https://www.espn.com/nfl/story/_/id/50427263/giants-qb-jj-mccarthy-says-fine-big-hit-injures-hip",
+      "chatter": false,
+      "kind": "News",
+      "image": ""
+    },
+    {
+      "id": "https://www.espn.com/nfl/story/_/id/50426855/john-harbaugh-says-giants-did-pull-offer-jonathan-taylor",
+      "title": "John Harbaugh: Giants did pull offer for Jonathan Taylor but 'things do change'",
+      "dek": "",
+      "time": "Sun, Nov 8, 8:12 PM EST",
+      "href": "https://www.espn.com/nfl/story/_/id/50426855/john-harbaugh-says-giants-did-pull-offer-jonathan-taylor",
+      "chatter": false,
+      "kind": "News",
+      "image": ""
+    },
+    {
+      "id": "https://www.espn.com/video/clip/_/id/50424771/game-highlights",
+      "title": "New York Giants vs. Philadelphia Eagles: Game Highlights",
+      "dek": "",
+      "time": "Sun, Nov 8, 4:25 PM EST",
+      "href": "https://www.espn.com/video/clip/_/id/50424771/game-highlights",
+      "chatter": false,
+      "kind": "News",
+      "image": ""
+    },
+    {
+      "id": "https://www.espn.com/nfl/story/_/id/50419727/jj-mccarthy-wowing-giants-concerns-maturity",
+      "title": "J.J. McCarthy wowing Giants after initial concerns over QB's 'maturity,' VP says",
+      "dek": "",
+      "time": "Sun, Nov 8, 9:23 AM EST",
+      "href": "https://www.espn.com/nfl/story/_/id/50419727/jj-mccarthy-wowing-giants-concerns-maturity",
+      "chatter": false,
+      "kind": "News",
+      "image": ""
+    },
+    {
+      "id": "https://www.espn.com/nfl/story/_/id/50381224/giants-care-nfc-east-favorites",
+      "title": "The New York Giants 'don't care' that they're NFC East favorites",
+      "dek": "",
+      "time": "Sat, Nov 7, 6:00 AM EST",
+      "href": "https://www.espn.com/nfl/story/_/id/50381224/giants-care-nfc-east-favorites",
+      "chatter": true,
+      "kind": "Buzz",
+      "image": ""
+    }
+  ],
+  "injuries": [
+    {
+      "id": "4242547",
+      "name": "Paulson Adebo",
+      "pos": "CB",
+      "status": "Day To Day"
+    },
+    {
+      "id": "4243389",
+      "name": "Calvin Austin III",
+      "pos": "WR",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4361834",
+      "name": "Jarrick Bernard-Converse",
+      "pos": "CB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "3123075",
+      "name": "Braxton Berrios",
+      "pos": "WR",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4429281",
+      "name": "Korie Black",
+      "pos": "CB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4035631",
+      "name": "Brian Burns",
+      "pos": "LB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4689114",
+      "name": "Jaxson Dart",
+      "pos": "QB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "5151880",
+      "name": "Thaddeus Dixon",
+      "pos": "CB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "3929950",
+      "name": "Tremaine Edmunds",
+      "pos": "LB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4036132",
+      "name": "Chauncey Golston",
+      "pos": "DE",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4429891",
+      "name": "DJ James",
+      "pos": "CB",
+      "status": "Questionable"
+    },
+    {
+      "id": "4870914",
+      "name": "Francis Mauigoa",
+      "pos": "OT",
+      "status": "Day To Day"
+    },
+    {
+      "id": "4424106",
+      "name": "Gunner Olszewski",
+      "pos": "WR",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "4368350",
+      "name": "Rico Payton",
+      "pos": "CB",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "2574891",
+      "name": "Roy Robertson-Harris",
+      "pos": "DT",
+      "status": "Injured Reserve"
+    }
+  ],
+  "roster": [
+    {
+      "id": "4570296",
+      "name": "Dalen Cambre",
+      "jersey": "83",
+      "pos": "WR",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "192 lbs",
+      "age": "25",
+      "exp": "2",
+      "college": "Louisiana",
+      "headshot": ""
+    },
+    {
+      "id": "5082353",
+      "name": "J.C. Davis",
+      "jersey": "74",
+      "pos": "OT",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "322 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "Illinois",
+      "headshot": ""
+    },
+    {
+      "id": "4691889",
+      "name": "Greg Desrosiers Jr.",
+      "jersey": "",
+      "pos": "RB",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "5' 11\"",
+      "weight": "200 lbs",
+      "age": "25",
+      "exp": "0",
+      "college": "Memphis",
+      "headshot": ""
+    },
+    {
+      "id": "3115303",
+      "name": "Jermaine Eluemunor",
+      "jersey": "72",
+      "pos": "OT",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "338 lbs",
+      "age": "31",
+      "exp": "10",
+      "college": "Texas A&M",
+      "headshot": ""
+    },
+    {
+      "id": "4590292",
+      "name": "Thomas Fidone II",
+      "jersey": "86",
+      "pos": "TE",
+      "unit": "Offense",
+      "status": "Out",
+      "height": "6' 6\"",
+      "weight": "255 lbs",
+      "age": "24",
+      "exp": "2",
+      "college": "Nebraska",
+      "headshot": ""
+    },
+    {
+      "id": "4682648",
+      "name": "Malachi Fields",
+      "jersey": "88",
+      "pos": "WR",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "222 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "Notre Dame",
+      "headshot": ""
+    },
+    {
+      "id": "4426489",
+      "name": "Bryan Hudson",
+      "jersey": "60",
+      "pos": "C",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 5\"",
+      "weight": "305 lbs",
+      "age": "25",
+      "exp": "1",
+      "college": "Louisville",
+      "headshot": ""
+    },
+    {
+      "id": "4692590",
+      "name": "Jalin Hyatt",
+      "jersey": "13",
+      "pos": "WR",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "185 lbs",
+      "age": "25",
+      "exp": "4",
+      "college": "Tennessee",
+      "headshot": ""
+    },
+    {
+      "id": "4429148",
+      "name": "Theo Johnson",
+      "jersey": "84",
+      "pos": "TE",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 6\"",
+      "weight": "264 lbs",
+      "age": "25",
+      "exp": "3",
+      "college": "Penn State",
+      "headshot": ""
+    },
+    {
+      "id": "4257188",
+      "name": "Charlie Jones",
+      "jersey": "89",
+      "pos": "WR",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "190 lbs",
+      "age": "28",
+      "exp": "5",
+      "college": "Purdue",
+      "headshot": ""
+    },
+    {
+      "id": "4361050",
+      "name": "Isaiah Likely",
+      "jersey": "9",
+      "pos": "TE",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "241 lbs",
+      "age": "26",
+      "exp": "5",
+      "college": "Coastal",
+      "headshot": ""
+    },
+    {
+      "id": "4431562",
+      "name": "Phil Mafah",
+      "jersey": "36",
+      "pos": "RB",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 1\"",
+      "weight": "232 lbs",
+      "age": "24",
+      "exp": "1",
+      "college": "Clemson",
+      "headshot": ""
+    },
+    {
+      "id": "2531358",
+      "name": "Chris Manhertz",
+      "jersey": "85",
+      "pos": "TE",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 6\"",
+      "weight": "235 lbs",
+      "age": "34",
+      "exp": "11",
+      "college": "Canisius",
+      "headshot": ""
+    },
+    {
+      "id": "4686362",
+      "name": "Marcus Mbow",
+      "jersey": "71",
+      "pos": "OT",
+      "unit": "Offense",
+      "status": "Out",
+      "height": "6' 5\"",
+      "weight": "300 lbs",
+      "age": "23",
+      "exp": "2",
+      "college": "Purdue",
+      "headshot": ""
+    },
+    {
+      "id": "4433970",
+      "name": "J.J. McCarthy",
+      "jersey": "18",
+      "pos": "QB",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "219 lbs",
+      "age": "23",
+      "exp": "3",
+      "college": "Michigan",
+      "headshot": ""
+    },
+    {
+      "id": "4040655",
+      "name": "Darnell Mooney",
+      "jersey": "17",
+      "pos": "WR",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "5' 11\"",
+      "weight": "177 lbs",
+      "age": "29",
+      "exp": "7",
+      "college": "Tulane",
+      "headshot": ""
+    },
+    {
+      "id": "4595348",
+      "name": "Malik Nabers",
+      "jersey": "1",
+      "pos": "WR",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "200 lbs",
+      "age": "23",
+      "exp": "3",
+      "college": "LSU",
+      "headshot": ""
+    },
+    {
+      "id": "2975417",
+      "name": "Patrick Ricard",
+      "jersey": "45",
+      "pos": "FB",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "300 lbs",
+      "age": "32",
+      "exp": "10",
+      "college": "Maine",
+      "headshot": ""
+    },
+    {
+      "id": "3929936",
+      "name": "Jon Runyan",
+      "jersey": "76",
+      "pos": "G",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "307 lbs",
+      "age": "29",
+      "exp": "7",
+      "college": "Michigan",
+      "headshot": ""
+    },
+    {
+      "id": "4240771",
+      "name": "John Michael Schmitz Jr.",
+      "jersey": "61",
+      "pos": "C",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "320 lbs",
+      "age": "27",
+      "exp": "4",
+      "college": "Minnesota",
+      "headshot": ""
+    },
+    {
+      "id": "4039243",
+      "name": "Josh Sills",
+      "jersey": "67",
+      "pos": "G",
+      "unit": "Offense",
+      "status": "Out",
+      "height": "6' 6\"",
+      "weight": "325 lbs",
+      "age": "27",
+      "exp": "3",
+      "college": "Oklahoma St",
+      "headshot": ""
+    },
+    {
+      "id": "4040761",
+      "name": "Devin Singletary",
+      "jersey": "26",
+      "pos": "RB",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "5' 7\"",
+      "weight": "203 lbs",
+      "age": "29",
+      "exp": "8",
+      "college": "FAU",
+      "headshot": ""
+    },
+    {
+      "id": "4696981",
+      "name": "Cam Skattebo",
+      "jersey": "44",
+      "pos": "RB",
+      "unit": "Offense",
+      "status": "Out",
+      "height": "5' 11\"",
+      "weight": "215 lbs",
+      "age": "24",
+      "exp": "2",
+      "college": "Arizona St",
+      "headshot": ""
+    },
+    {
+      "id": "3049339",
+      "name": "Aaron Stinnie",
+      "jersey": "64",
+      "pos": "G",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "312 lbs",
+      "age": "32",
+      "exp": "9",
+      "college": "James Madison",
+      "headshot": ""
+    },
+    {
+      "id": "4259566",
+      "name": "Andrew Thomas",
+      "jersey": "78",
+      "pos": "OT",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 5\"",
+      "weight": "315 lbs",
+      "age": "27",
+      "exp": "7",
+      "college": "Georgia",
+      "headshot": ""
+    },
+    {
+      "id": "4360516",
+      "name": "Tyrone Tracy Jr.",
+      "jersey": "29",
+      "pos": "RB",
+      "unit": "Offense",
+      "status": "Injured Reserve",
+      "height": "5' 11\"",
+      "weight": "210 lbs",
+      "age": "26",
+      "exp": "3",
+      "college": "Purdue",
+      "headshot": ""
+    },
+    {
+      "id": "2969939",
+      "name": "Jameis Winston",
+      "jersey": "19",
+      "pos": "QB",
+      "unit": "Offense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "231 lbs",
+      "age": "32",
+      "exp": "12",
+      "college": "Florida St",
+      "headshot": ""
+    },
+    {
+      "id": "4426542",
+      "name": "Darius Alexander",
+      "jersey": "91",
+      "pos": "DT",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "310 lbs",
+      "age": "26",
+      "exp": "2",
+      "college": "Toledo",
+      "headshot": ""
+    },
+    {
+      "id": "4428328",
+      "name": "Deonte Banks",
+      "jersey": "2",
+      "pos": "CB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 2\"",
+      "weight": "200 lbs",
+      "age": "25",
+      "exp": "4",
+      "college": "Maryland",
+      "headshot": ""
+    },
+    {
+      "id": "4362234",
+      "name": "Zaire Barnes",
+      "jersey": "46",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 1\"",
+      "weight": "232 lbs",
+      "age": "27",
+      "exp": "4",
+      "college": "W Michigan",
+      "headshot": ""
+    },
+    {
+      "id": "3932901",
+      "name": "Elijah Campbell",
+      "jersey": "28",
+      "pos": "S",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "5' 11\"",
+      "weight": "190 lbs",
+      "age": "31",
+      "exp": "6",
+      "college": "Northern Iowa",
+      "headshot": ""
+    },
+    {
+      "id": "4725996",
+      "name": "Abdul Carter",
+      "jersey": "3",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "252 lbs",
+      "age": "23",
+      "exp": "2",
+      "college": "Penn State",
+      "headshot": ""
+    },
+    {
+      "id": "4427207",
+      "name": "Trace Ford",
+      "jersey": "48",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 2\"",
+      "weight": "252 lbs",
+      "age": "25",
+      "exp": "1",
+      "college": "Oklahoma",
+      "headshot": ""
+    },
+    {
+      "id": "16837",
+      "name": "Shelby Harris",
+      "jersey": "93",
+      "pos": "DT",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 2\"",
+      "weight": "288 lbs",
+      "age": "35",
+      "exp": "12",
+      "college": "Illinois St",
+      "headshot": ""
+    },
+    {
+      "id": "4040615",
+      "name": "Malik Harrison",
+      "jersey": "54",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "247 lbs",
+      "age": "28",
+      "exp": "7",
+      "college": "Ohio State",
+      "headshot": ""
+    },
+    {
+      "id": "4373809",
+      "name": "Jevon Holland",
+      "jersey": "8",
+      "pos": "S",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 1\"",
+      "weight": "207 lbs",
+      "age": "26",
+      "exp": "6",
+      "college": "Oregon",
+      "headshot": ""
+    },
+    {
+      "id": "4921249",
+      "name": "Colton Hood",
+      "jersey": "12",
+      "pos": "CB",
+      "unit": "Defense",
+      "status": "Out",
+      "height": "6' 0\"",
+      "weight": "195 lbs",
+      "age": "21",
+      "exp": "0",
+      "college": "Tennessee",
+      "headshot": ""
+    },
+    {
+      "id": "5159928",
+      "name": "Bobby Jamison-Travis",
+      "jersey": "97",
+      "pos": "DT",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "328 lbs",
+      "age": "25",
+      "exp": "0",
+      "college": "Auburn",
+      "headshot": ""
+    },
+    {
+      "id": "4427636",
+      "name": "Nic Jones",
+      "jersey": "31",
+      "pos": "CB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "189 lbs",
+      "age": "25",
+      "exp": "3",
+      "college": "Ball State",
+      "headshot": ""
+    },
+    {
+      "id": "4876380",
+      "name": "Jack Kelly",
+      "jersey": "51",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 1\"",
+      "weight": "240 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "BYU",
+      "headshot": ""
+    },
+    {
+      "id": "4258237",
+      "name": "Raheem Layne",
+      "jersey": "43",
+      "pos": "S",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "5' 11\"",
+      "weight": "192 lbs",
+      "age": "27",
+      "exp": "3",
+      "college": "Indiana",
+      "headshot": ""
+    },
+    {
+      "id": "4371961",
+      "name": "Micah McFadden",
+      "jersey": "41",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 2\"",
+      "weight": "232 lbs",
+      "age": "26",
+      "exp": "5",
+      "college": "Indiana",
+      "headshot": ""
+    },
+    {
+      "id": "4361266",
+      "name": "Greg Newsome II",
+      "jersey": "20",
+      "pos": "CB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "192 lbs",
+      "age": "26",
+      "exp": "6",
+      "college": "Northwestern",
+      "headshot": ""
+    },
+    {
+      "id": "4430261",
+      "name": "Tyler Nubin",
+      "jersey": "27",
+      "pos": "S",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 2\"",
+      "weight": "210 lbs",
+      "age": "25",
+      "exp": "3",
+      "college": "Minnesota",
+      "headshot": ""
+    },
+    {
+      "id": "5144942",
+      "name": "CJ Okoye",
+      "jersey": "99",
+      "pos": "DT",
+      "unit": "Defense",
+      "status": "Out",
+      "height": "6' 6\"",
+      "weight": "370 lbs",
+      "age": "25",
+      "exp": "2",
+      "college": "",
+      "headshot": ""
+    },
+    {
+      "id": "4431321",
+      "name": "Dru Phillips",
+      "jersey": "22",
+      "pos": "CB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "5' 11\"",
+      "weight": "180 lbs",
+      "age": "24",
+      "exp": "3",
+      "college": "Kentucky",
+      "headshot": ""
+    },
+    {
+      "id": "4240706",
+      "name": "Jason Pinnock",
+      "jersey": "25",
+      "pos": "S",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 0\"",
+      "weight": "200 lbs",
+      "age": "27",
+      "exp": "6",
+      "college": "Pitt",
+      "headshot": ""
+    },
+    {
+      "id": "2977670",
+      "name": "DJ Reader",
+      "jersey": "98",
+      "pos": "DT",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "335 lbs",
+      "age": "32",
+      "exp": "11",
+      "college": "Clemson",
+      "headshot": ""
+    },
+    {
+      "id": "4691043",
+      "name": "Nikko Reed",
+      "jersey": "35",
+      "pos": "CB",
+      "unit": "Defense",
+      "status": "Out",
+      "height": "5' 10\"",
+      "weight": "180 lbs",
+      "age": "23",
+      "exp": "2",
+      "college": "Oregon",
+      "headshot": ""
+    },
+    {
+      "id": "4950400",
+      "name": "Arvell Reese",
+      "jersey": "52",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 4\"",
+      "weight": "243 lbs",
+      "age": "21",
+      "exp": "0",
+      "college": "Ohio State",
+      "headshot": ""
+    },
+    {
+      "id": "3042476",
+      "name": "Dawuane Smoot",
+      "jersey": "96",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "264 lbs",
+      "age": "31",
+      "exp": "10",
+      "college": "Illinois",
+      "headshot": ""
+    },
+    {
+      "id": "4426326",
+      "name": "Kayvon Thibodeaux",
+      "jersey": "5",
+      "pos": "LB",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "6' 5\"",
+      "weight": "258 lbs",
+      "age": "25",
+      "exp": "5",
+      "college": "Oregon",
+      "headshot": ""
+    },
+    {
+      "id": "4362492",
+      "name": "Ar'Darius Washington",
+      "jersey": "24",
+      "pos": "S",
+      "unit": "Defense",
+      "status": "Active",
+      "height": "5' 8\"",
+      "weight": "180 lbs",
+      "age": "27",
+      "exp": "5",
+      "college": "TCU",
+      "headshot": ""
+    },
+    {
+      "id": "4883114",
+      "name": "Ben Mann",
+      "jersey": "58",
+      "pos": "LS",
+      "unit": "Special",
+      "status": "Active",
+      "height": "6' 5\"",
+      "weight": "232 lbs",
+      "age": "24",
+      "exp": "0",
+      "college": "Boston College",
+      "headshot": ""
+    },
+    {
+      "id": "4260224",
+      "name": "Jordan Stout",
+      "jersey": "15",
+      "pos": "P",
+      "unit": "Special",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "214 lbs",
+      "age": "28",
+      "exp": "5",
+      "college": "Penn State",
+      "headshot": ""
+    },
+    {
+      "id": "5082424",
+      "name": "Dominic Zvada",
+      "jersey": "34",
+      "pos": "PK",
+      "unit": "Special",
+      "status": "Active",
+      "height": "6' 3\"",
+      "weight": "187 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "Michigan",
+      "headshot": ""
+    },
+    {
+      "id": "4242547",
+      "name": "Paulson Adebo",
+      "jersey": "21",
+      "pos": "CB",
+      "unit": "Reserve",
+      "status": "Day To Day",
+      "height": "6' 1\"",
+      "weight": "192 lbs",
+      "age": "27",
+      "exp": "6",
+      "college": "Stanford",
+      "headshot": ""
+    },
+    {
+      "id": "4243389",
+      "name": "Calvin Austin III",
+      "jersey": "82",
+      "pos": "WR",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "5' 9\"",
+      "weight": "162 lbs",
+      "age": "27",
+      "exp": "5",
+      "college": "Memphis",
+      "headshot": ""
+    },
+    {
+      "id": "4361834",
+      "name": "Jarrick Bernard-Converse",
+      "jersey": "35",
+      "pos": "CB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 1\"",
+      "weight": "205 lbs",
+      "age": "26",
+      "exp": "4",
+      "college": "LSU",
+      "headshot": ""
+    },
+    {
+      "id": "3123075",
+      "name": "Braxton Berrios",
+      "jersey": "87",
+      "pos": "WR",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "5' 9\"",
+      "weight": "190 lbs",
+      "age": "31",
+      "exp": "9",
+      "college": "Miami",
+      "headshot": ""
+    },
+    {
+      "id": "4429281",
+      "name": "Korie Black",
+      "jersey": "38",
+      "pos": "CB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 0\"",
+      "weight": "190 lbs",
+      "age": "24",
+      "exp": "2",
+      "college": "Oklahoma St",
+      "headshot": ""
+    },
+    {
+      "id": "4035631",
+      "name": "Brian Burns",
+      "jersey": "0",
+      "pos": "LB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 5\"",
+      "weight": "250 lbs",
+      "age": "28",
+      "exp": "8",
+      "college": "Florida St",
+      "headshot": ""
+    },
+    {
+      "id": "4689114",
+      "name": "Jaxson Dart",
+      "jersey": "6",
+      "pos": "QB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 2\"",
+      "weight": "223 lbs",
+      "age": "23",
+      "exp": "2",
+      "college": "Ole Miss",
+      "headshot": ""
+    },
+    {
+      "id": "5151880",
+      "name": "Thaddeus Dixon",
+      "jersey": "39",
+      "pos": "CB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 1\"",
+      "weight": "195 lbs",
+      "age": "24",
+      "exp": "0",
+      "college": "North Carolina",
+      "headshot": ""
+    },
+    {
+      "id": "3929950",
+      "name": "Tremaine Edmunds",
+      "jersey": "49",
+      "pos": "LB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 4\"",
+      "weight": "251 lbs",
+      "age": "28",
+      "exp": "9",
+      "college": "Virginia Tech",
+      "headshot": ""
+    },
+    {
+      "id": "4036132",
+      "name": "Chauncey Golston",
+      "jersey": "57",
+      "pos": "DE",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 5\"",
+      "weight": "277 lbs",
+      "age": "28",
+      "exp": "6",
+      "college": "Iowa",
+      "headshot": ""
+    },
+    {
+      "id": "4429891",
+      "name": "DJ James",
+      "jersey": "36",
+      "pos": "CB",
+      "unit": "Reserve",
+      "status": "Questionable",
+      "height": "6' 0\"",
+      "weight": "175 lbs",
+      "age": "25",
+      "exp": "1",
+      "college": "Auburn",
+      "headshot": ""
+    },
+    {
+      "id": "4870914",
+      "name": "Francis Mauigoa",
+      "jersey": "65",
+      "pos": "OT",
+      "unit": "Reserve",
+      "status": "Day To Day",
+      "height": "6' 6\"",
+      "weight": "335 lbs",
+      "age": "21",
+      "exp": "0",
+      "college": "Miami",
+      "headshot": ""
+    },
+    {
+      "id": "4424106",
+      "name": "Gunner Olszewski",
+      "jersey": "80",
+      "pos": "WR",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 0\"",
+      "weight": "190 lbs",
+      "age": "29",
+      "exp": "8",
+      "college": "Bemidji St",
+      "headshot": ""
+    },
+    {
+      "id": "4368350",
+      "name": "Rico Payton",
+      "jersey": "36",
+      "pos": "CB",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 0\"",
+      "weight": "182 lbs",
+      "age": "26",
+      "exp": "3",
+      "college": "Pittsburg St",
+      "headshot": ""
+    },
+    {
+      "id": "2574891",
+      "name": "Roy Robertson-Harris",
+      "jersey": "95",
+      "pos": "DT",
+      "unit": "Reserve",
+      "status": "Injured Reserve",
+      "height": "6' 7\"",
+      "weight": "300 lbs",
+      "age": "33",
+      "exp": "10",
+      "college": "UTEP",
+      "headshot": ""
+    },
+    {
+      "id": "4689988",
+      "name": "Jason Brownlee",
+      "jersey": "",
+      "pos": "WR",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 3\"",
+      "weight": "202 lbs",
+      "age": "27",
+      "exp": "3",
+      "college": "Southern Miss",
+      "headshot": ""
+    },
+    {
+      "id": "5393270",
+      "name": "Grant Finley",
+      "jersey": "47",
+      "pos": "FB",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 4\"",
+      "weight": "281 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "MO Western",
+      "headshot": ""
+    },
+    {
+      "id": "4565297",
+      "name": "Dontae Fleming",
+      "jersey": "37",
+      "pos": "WR",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 2\"",
+      "weight": "180 lbs",
+      "age": "24",
+      "exp": "1",
+      "college": "Tulane",
+      "headshot": ""
+    },
+    {
+      "id": "4687706",
+      "name": "Josh Gesky",
+      "jersey": "",
+      "pos": "G",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 5\"",
+      "weight": "308 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "Illinois",
+      "headshot": ""
+    },
+    {
+      "id": "4570561",
+      "name": "Eric Gray",
+      "jersey": "20",
+      "pos": "RB",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "5' 10\"",
+      "weight": "211 lbs",
+      "age": "27",
+      "exp": "4",
+      "college": "Oklahoma",
+      "headshot": ""
+    },
+    {
+      "id": "5360470",
+      "name": "Jarrod Gray",
+      "jersey": "79",
+      "pos": "OT",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 7\"",
+      "weight": "318 lbs",
+      "age": "22",
+      "exp": "0",
+      "college": "",
+      "headshot": ""
+    },
+    {
+      "id": "4240548",
+      "name": "Kendrick Green",
+      "jersey": "",
+      "pos": "C",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 4\"",
+      "weight": "315 lbs",
+      "age": "27",
+      "exp": "5",
+      "college": "Illinois",
+      "headshot": ""
+    },
+    {
+      "id": "4243322",
+      "name": "Jake Haener",
+      "jersey": "13",
+      "pos": "QB",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 1\"",
+      "weight": "200 lbs",
+      "age": "27",
+      "exp": "3",
+      "college": "Fresno St",
+      "headshot": ""
+    },
+    {
+      "id": "4695086",
+      "name": "Chandler Martin",
+      "jersey": "55",
+      "pos": "LB",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 0\"",
+      "weight": "230 lbs",
+      "age": "23",
+      "exp": "1",
+      "college": "Memphis",
+      "headshot": ""
+    },
+    {
+      "id": "4700676",
+      "name": "C.J. Ravenell",
+      "jersey": "",
+      "pos": "DE",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 5\"",
+      "weight": "300 lbs",
+      "age": "26",
+      "exp": "2",
+      "college": "MO Western",
+      "headshot": ""
+    },
+    {
+      "id": "4374032",
+      "name": "Jaden Robinson",
+      "jersey": "",
+      "pos": "CB",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 0\"",
+      "weight": "193 lbs",
+      "age": "25",
+      "exp": "1",
+      "college": "Oregon St",
+      "headshot": ""
+    },
+    {
+      "id": "5344428",
+      "name": "Ryan Schernecke",
+      "jersey": "70",
+      "pos": "OT",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 8\"",
+      "weight": "330 lbs",
+      "age": "23",
+      "exp": "0",
+      "college": "Kutztown",
+      "headshot": ""
+    },
+    {
+      "id": "4875981",
+      "name": "Geno VanDeMark",
+      "jersey": "69",
+      "pos": "OL",
+      "unit": "Practice",
+      "status": "Practice Squad",
+      "height": "6' 5\"",
+      "weight": "326 lbs",
+      "age": "24",
+      "exp": "0",
+      "college": "Alabama",
+      "headshot": ""
+    }
+  ],
+  "sheet": [
+    {
+      "label": "Pts / game",
+      "value": "23.3"
+    },
+    {
+      "label": "Pass yds",
+      "value": "1,702"
+    },
+    {
+      "label": "Rush yds",
+      "value": "817"
+    },
+    {
+      "label": "Takeaways",
+      "value": "9"
+    },
+    {
+      "label": "Sacks",
+      "value": "9"
+    },
+    {
+      "label": "TO margin",
+      "value": "-2"
+    }
+  ],
+  "game": {
+    "giantsWin": "49",
+    "oppWin": "51",
+    "live": "",
+    "spot": "",
+    "money": "Giants -125 · Commanders +105",
+    "weather": "52° · 29% precip · gusts 13",
+    "field": "Turf",
+    "giantsForm": [
+      {
+        "result": "W",
+        "opponent": "ARI",
+        "side": "vs",
+        "score": "36-24",
+        "week": "W4"
+      },
+      {
+        "result": "T",
+        "opponent": "WSH",
+        "side": "at",
+        "score": "27-27 OT",
+        "week": "W5"
+      },
+      {
+        "result": "L",
+        "opponent": "NO",
+        "side": "vs",
+        "score": "34-27",
+        "week": "W6"
+      },
+      {
+        "result": "W",
+        "opponent": "HOU",
+        "side": "at",
+        "score": "27-21 OT",
+        "week": "W7"
+      },
+      {
+        "result": "W",
+        "opponent": "PHI",
+        "side": "at",
+        "score": "19-11",
+        "week": "W9"
+      }
+    ],
+    "oppForm": [
+      {
+        "result": "L",
+        "opponent": "IND",
+        "side": "vs",
+        "score": "30-13",
+        "week": "W4"
+      },
+      {
+        "result": "T",
+        "opponent": "NYG",
+        "side": "vs",
+        "score": "27-27 OT",
+        "week": "W5"
+      },
+      {
+        "result": "L",
+        "opponent": "SF",
+        "side": "at",
+        "score": "23-17",
+        "week": "W6"
+      },
+      {
+        "result": "W",
+        "opponent": "PHI",
+        "side": "vs",
+        "score": "27-10",
+        "week": "W8"
+      },
+      {
+        "result": "L",
+        "opponent": "LAR",
+        "side": "vs",
+        "score": "20-13",
+        "week": "W9"
+      }
+    ],
+    "giantsOut": [
+      {
+        "id": "4590292",
+        "name": "Thomas Fidone II",
+        "pos": "TE",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      },
+      {
+        "id": "4696981",
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "status": "Out",
+        "detail": "Hamstring"
+      },
+      {
+        "id": "5144942",
+        "name": "CJ Okoye",
+        "pos": "DT",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      },
+      {
+        "id": "4691043",
+        "name": "Nikko Reed",
+        "pos": "CB",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      },
+      {
+        "id": "4039243",
+        "name": "Josh Sills",
+        "pos": "G",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      }
+    ],
+    "oppOut": [
+      {
+        "id": "2576736",
+        "name": "Lucas Patrick",
+        "pos": "G",
+        "status": "Questionable",
+        "detail": "Concussion"
+      },
+      {
+        "id": "4432722",
+        "name": "Athan Kaliakmanis",
+        "pos": "QB",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      },
+      {
+        "id": "4605488",
+        "name": "Tanoa Togiai",
+        "pos": "G",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      },
+      {
+        "id": "3122797",
+        "name": "Isaac Yiadom",
+        "pos": "CB",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      },
+      {
+        "id": "2971586",
+        "name": "Fabian Moreau",
+        "pos": "CB",
+        "status": "Out",
+        "detail": "Coach's Decision"
+      }
+    ],
+    "compare": [
+      {
+        "label": "Pts / game",
+        "giants": "23.3",
+        "opp": "22.7"
+      },
+      {
+        "label": "Yds / game",
+        "giants": "359.9",
+        "opp": "341.1"
+      },
+      {
+        "label": "Pass / game",
+        "giants": "243.1",
+        "opp": "214.6"
+      },
+      {
+        "label": "Rush / game",
+        "giants": "116.7",
+        "opp": "126.6"
+      },
+      {
+        "label": "Pts allowed",
+        "giants": "23.0",
+        "opp": "26.0"
+      },
+      {
+        "label": "Yds allowed",
+        "giants": "320.3",
+        "opp": "359.1"
+      }
+    ],
+    "leaders": [
+      {
+        "side": "Giants",
+        "label": "Passing",
+        "name": "Jameis Winston",
+        "line": "90/158, 957 YDS, 7 TD, 5 INT"
+      },
+      {
+        "side": "Giants",
+        "label": "Rushing",
+        "name": "Cam Skattebo",
+        "line": "98 CAR, 418 YDS, 2 TD"
+      },
+      {
+        "side": "Giants",
+        "label": "Receiving",
+        "name": "Malik Nabers",
+        "line": "48 REC, 605 YDS, 2 TD"
+      },
+      {
+        "side": "Commanders",
+        "label": "Passing",
+        "name": "Jayden Daniels",
+        "line": "91/145, 976 YDS, 6 TD"
+      },
+      {
+        "side": "Commanders",
+        "label": "Rushing",
+        "name": "Jacory Croskey-Merritt",
+        "line": "67 CAR, 239 YDS, 2 TD"
+      },
+      {
+        "side": "Commanders",
+        "label": "Receiving",
+        "name": "Antonio Williams",
+        "line": "23 REC, 259 YDS, 1 TD"
+      }
+    ],
+    "drives": [],
+    "scores": []
+  },
+  "depth": [
+    {
+      "name": "Base 3-4 D",
+      "rows": [
+        {
+          "pos": "LDE",
+          "players": [
+            {
+              "id": "16837",
+              "name": "Shelby Harris"
+            },
+            {
+              "id": "5159928",
+              "name": "Bobby Jamison-Travis"
+            },
+            {
+              "id": "2574891",
+              "name": "Roy Robertson-Harris"
+            }
+          ]
+        },
+        {
+          "pos": "NT",
+          "players": [
+            {
+              "id": "2977670",
+              "name": "DJ Reader"
+            },
+            {
+              "id": "5144942",
+              "name": "CJ Okoye"
+            }
+          ]
+        },
+        {
+          "pos": "RDE",
+          "players": [
+            {
+              "id": "4426542",
+              "name": "Darius Alexander"
+            },
+            {
+              "id": "4036132",
+              "name": "Chauncey Golston"
+            }
+          ]
+        },
+        {
+          "pos": "WLB",
+          "players": [
+            {
+              "id": "4426326",
+              "name": "Kayvon Thibodeaux"
+            },
+            {
+              "id": "3042476",
+              "name": "Dawuane Smoot"
+            },
+            {
+              "id": "4035631",
+              "name": "Brian Burns"
+            }
+          ]
+        },
+        {
+          "pos": "LILB",
+          "players": [
+            {
+              "id": "4950400",
+              "name": "Arvell Reese"
+            },
+            {
+              "id": "4876380",
+              "name": "Jack Kelly"
+            },
+            {
+              "id": "4040615",
+              "name": "Malik Harrison"
+            }
+          ]
+        },
+        {
+          "pos": "RILB",
+          "players": [
+            {
+              "id": "4371961",
+              "name": "Micah McFadden"
+            },
+            {
+              "id": "4362234",
+              "name": "Zaire Barnes"
+            },
+            {
+              "id": "3929950",
+              "name": "Tremaine Edmunds"
+            }
+          ]
+        },
+        {
+          "pos": "SLB",
+          "players": [
+            {
+              "id": "4725996",
+              "name": "Abdul Carter"
+            },
+            {
+              "id": "4427207",
+              "name": "Trace Ford"
+            }
+          ]
+        },
+        {
+          "pos": "LCB",
+          "players": [
+            {
+              "id": "4242547",
+              "name": "Paulson Adebo"
+            },
+            {
+              "id": "4428328",
+              "name": "Deonte Banks"
+            },
+            {
+              "id": "5151880",
+              "name": "Thaddeus Dixon"
+            }
+          ]
+        },
+        {
+          "pos": "SS",
+          "players": [
+            {
+              "id": "4430261",
+              "name": "Tyler Nubin"
+            },
+            {
+              "id": "4240706",
+              "name": "Jason Pinnock"
+            }
+          ]
+        },
+        {
+          "pos": "FS",
+          "players": [
+            {
+              "id": "4373809",
+              "name": "Jevon Holland"
+            },
+            {
+              "id": "4362492",
+              "name": "Ar'Darius Washington"
+            },
+            {
+              "id": "3932901",
+              "name": "Elijah Campbell"
+            }
+          ]
+        },
+        {
+          "pos": "RCB",
+          "players": [
+            {
+              "id": "4361266",
+              "name": "Greg Newsome II"
+            },
+            {
+              "id": "4921249",
+              "name": "Colton Hood"
+            },
+            {
+              "id": "4429281",
+              "name": "Korie Black"
+            }
+          ]
+        },
+        {
+          "pos": "NB",
+          "players": [
+            {
+              "id": "4431321",
+              "name": "Dru Phillips"
+            },
+            {
+              "id": "4427636",
+              "name": "Nic Jones"
+            },
+            {
+              "id": "4691043",
+              "name": "Nikko Reed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Special Teams",
+      "rows": [
+        {
+          "pos": "PK",
+          "players": [
+            {
+              "id": "5082424",
+              "name": "Dominic Zvada"
+            }
+          ]
+        },
+        {
+          "pos": "P",
+          "players": [
+            {
+              "id": "4260224",
+              "name": "Jordan Stout"
+            }
+          ]
+        },
+        {
+          "pos": "H",
+          "players": [
+            {
+              "id": "4260224",
+              "name": "Jordan Stout"
+            }
+          ]
+        },
+        {
+          "pos": "PR",
+          "players": [
+            {
+              "id": "4257188",
+              "name": "Charlie Jones"
+            },
+            {
+              "id": "4373809",
+              "name": "Jevon Holland"
+            },
+            {
+              "id": "4243389",
+              "name": "Calvin Austin III"
+            }
+          ]
+        },
+        {
+          "pos": "KR",
+          "players": [
+            {
+              "id": "4257188",
+              "name": "Charlie Jones"
+            },
+            {
+              "id": "4428328",
+              "name": "Deonte Banks"
+            },
+            {
+              "id": "4360516",
+              "name": "Tyrone Tracy Jr."
+            }
+          ]
+        },
+        {
+          "pos": "LS",
+          "players": [
+            {
+              "id": "4883114",
+              "name": "Ben Mann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3WR 1TE",
+      "rows": [
+        {
+          "pos": "WR",
+          "players": [
+            {
+              "id": "4595348",
+              "name": "Malik Nabers"
+            },
+            {
+              "id": "4257188",
+              "name": "Charlie Jones"
+            },
+            {
+              "id": "3123075",
+              "name": "Braxton Berrios"
+            }
+          ]
+        },
+        {
+          "pos": "WR",
+          "players": [
+            {
+              "id": "4682648",
+              "name": "Malachi Fields"
+            },
+            {
+              "id": "4692590",
+              "name": "Jalin Hyatt"
+            },
+            {
+              "id": "4424106",
+              "name": "Gunner Olszewski"
+            }
+          ]
+        },
+        {
+          "pos": "WR",
+          "players": [
+            {
+              "id": "4040655",
+              "name": "Darnell Mooney"
+            },
+            {
+              "id": "4243389",
+              "name": "Calvin Austin III"
+            }
+          ]
+        },
+        {
+          "pos": "LT",
+          "players": [
+            {
+              "id": "4259566",
+              "name": "Andrew Thomas"
+            },
+            {
+              "id": "5082353",
+              "name": "J.C. Davis"
+            }
+          ]
+        },
+        {
+          "pos": "LG",
+          "players": [
+            {
+              "id": "3929936",
+              "name": "Jon Runyan"
+            },
+            {
+              "id": "3049339",
+              "name": "Aaron Stinnie"
+            },
+            {
+              "id": "4039243",
+              "name": "Josh Sills"
+            }
+          ]
+        },
+        {
+          "pos": "C",
+          "players": [
+            {
+              "id": "4426489",
+              "name": "Bryan Hudson"
+            },
+            {
+              "id": "4240771",
+              "name": "John Michael Schmitz Jr."
+            }
+          ]
+        },
+        {
+          "pos": "RG",
+          "players": [
+            {
+              "id": "4870914",
+              "name": "Francis Mauigoa"
+            },
+            {
+              "id": "3049339",
+              "name": "Aaron Stinnie"
+            }
+          ]
+        },
+        {
+          "pos": "RT",
+          "players": [
+            {
+              "id": "3115303",
+              "name": "Jermaine Eluemunor"
+            },
+            {
+              "id": "4686362",
+              "name": "Marcus Mbow"
+            }
+          ]
+        },
+        {
+          "pos": "QB",
+          "players": [
+            {
+              "id": "4433970",
+              "name": "J.J. McCarthy"
+            },
+            {
+              "id": "2969939",
+              "name": "Jameis Winston"
+            },
+            {
+              "id": "4689114",
+              "name": "Jaxson Dart"
+            }
+          ]
+        },
+        {
+          "pos": "TE",
+          "players": [
+            {
+              "id": "4361050",
+              "name": "Isaiah Likely"
+            },
+            {
+              "id": "4429148",
+              "name": "Theo Johnson"
+            },
+            {
+              "id": "2531358",
+              "name": "Chris Manhertz"
+            }
+          ]
+        },
+        {
+          "pos": "RB",
+          "players": [
+            {
+              "id": "4696981",
+              "name": "Cam Skattebo"
+            },
+            {
+              "id": "4040761",
+              "name": "Devin Singletary"
+            },
+            {
+              "id": "4691889",
+              "name": "Greg Desrosiers Jr."
+            }
+          ]
+        },
+        {
+          "pos": "FB",
+          "players": [
+            {
+              "id": "2975417",
+              "name": "Patrick Ricard"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": [],
+  "practice": [
+    {
+      "id": "4590292",
+      "name": "Thomas Fidone II",
+      "pos": "TE",
+      "status": "Out",
+      "body": "Coach's Decision",
+      "note": "Fidone (coach's decision) is inactive for Sunday's contest in Philadelphia, Dan Salomone of the Giants' official site reports. Fidone suited up for each of New York's previous t…",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    },
+    {
+      "id": "4696981",
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "status": "Out",
+      "body": "Hamstring",
+      "note": "Skattebo (hamstring) is inactive for Sunday's game against the Eagles, Dan Salomone of the Giants' official site reports. Skattebo reportedly pushed to play Sunday, but Jordan R…",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    },
+    {
+      "id": "5144942",
+      "name": "CJ Okoye",
+      "pos": "DT",
+      "status": "Out",
+      "body": "Coach's Decision",
+      "note": "inactive inactive",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    },
+    {
+      "id": "4691043",
+      "name": "Nikko Reed",
+      "pos": "CB",
+      "status": "Out",
+      "body": "Coach's Decision",
+      "note": "inactive inactive",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    },
+    {
+      "id": "4039243",
+      "name": "Josh Sills",
+      "pos": "G",
+      "status": "Out",
+      "body": "Coach's Decision",
+      "note": "inactive inactive",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    },
+    {
+      "id": "4921249",
+      "name": "Colton Hood",
+      "pos": "CB",
+      "status": "Out",
+      "body": "Coach's Decision",
+      "note": "inactive inactive",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    },
+    {
+      "id": "4686362",
+      "name": "Marcus Mbow",
+      "pos": "OT",
+      "status": "Out",
+      "body": "Coach's Decision",
+      "note": "inactive inactive",
+      "noted": "Sun, Nov 8",
+      "weekday": "Sun",
+      "practice": "",
+      "reserve": false
+    }
+  ]
+}
