@@ -20,3 +20,4 @@ One dated line per decision. Newest last.
 - 2026-11-29 · gitleaks runs as the CLI from a pinned release with a hard-coded SHA-256 instead of gitleaks-action, which has a proprietary EULA and wants a token that can comment. Dependabot won't bump GITLEAKS_VERSION; update it by hand.
 - 2026-11-29 · Starter trimmed: TanStack devtools, the typography plugin, the theme toggle (and its inline script), Google Fonts import, demo header/footer/about route removed (B11). routeTree.gen.ts and worker-configuration.d.ts are committed so typecheck works before a build.
 - 2026-11-29 · Route A chosen for the first deploy: Wayne runs npm run deploy locally, then connects Workers Builds.
+- 2026-11-29 · Spec fix (Step 1 item 10): the dashboard section is Settings → Builds, with Production and Previews Base tabs; Preview builds are switched on under Previews Base. Builds uses an auto-created API token (BBW-TOKEN); its scope gets checked against S9 in Step 7.
