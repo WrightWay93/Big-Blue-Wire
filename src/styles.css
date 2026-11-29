@@ -1,0 +1,23 @@
+/* Big Blue Wire design tokens (PROJECT_START §6.3). Fonts are self-hosted in Step 2 (P7);
+   until then the fallback stacks apply. */
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;            /* drop Tailwind's default palette: only these tokens exist (B11) */
+  --color-paper: #f3efe6;        /* page background */
+  --color-card: #fffcf7;
+  --color-chip: #efe8da;
+  --color-line: #e2dacb;
+  --color-ink: #141820;
+  --color-muted: #5e6572;
+  --color-navy: #0c2340;
+  --color-on-navy: #f7f4ee;
+  --color-red: #b3122e;
+  --color-on-red: #fff7f6;
+  --color-red-on-navy: #d57d8c;  /* new (B9): red labels on navy, 5.4:1 */
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;  /* 500, 600, 700 */
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;            /* 400, 600, 700, italic 400 */
+}
+
+html, body { background: var(--color-paper); color: var(--color-ink); }
+button, [role="button"] { cursor: pointer; }  /* v0: buttons show a pointer (Tailwind v4 dropped it) */

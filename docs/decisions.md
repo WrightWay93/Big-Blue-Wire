@@ -12,3 +12,12 @@ One dated line per decision. Newest last.
 - 2026-11-28 · Spec fix 8 (rate limits): S5 now keys by route plus an in-memory salted hash of the client IP (never stored or logged), with route-wide backstop bindings SEARCH_ALL and ZIP_ALL at 10× in §8.1; the admin limit stays route-wide.
 - 2026-11-28 · Git identity: this repo's commits use Wayne's GitHub noreply address and the name WrightWay93.
 - 2026-11-28 · Idea (not scheduled): Wayne plans a security project to harden the desk against malicious agents and review secure processes; to be scoped as its own work after Step 0.
+- 2026-11-29 · Docs check: Cloudflare's docs confirm Previews need Wrangler 4.135.0+, a required (even empty) "previews" block, no inherited bindings, and that Workers Builds defaults to Node 24.22.1 and reads .nvmrc; spec fix 6 closed. Free-plan limits in §5.3 still match.
+- 2026-11-29 · Spec fix (§8.2): the local cron URL is /cdn-cgi/local/scheduled, not /cdn-cgi/handler/scheduled; dev runs on port 3000 here.
+- 2026-11-29 · CI runs npm run build too (Wayne's choice), and also runs on pushes to main so main's status is visible.
+- 2026-11-29 · Tooling: ESLint pinned to 9 because eslint-plugin-react (react/no-danger) doesn't support ESLint 10 yet; Vitest pinned to 4.x (fix 5); @playwright/test pinned to 1.63.0 to match the preinstalled browser here.
+- 2026-11-29 · npm 11 (bundled with Node 24) blocks install scripts by default; only esbuild and workerd are approved, by name, in package.json allowScripts (S10). Approving by name keeps Dependabot bumps working.
+- 2026-11-29 · gitleaks runs as the CLI from a pinned release with a hard-coded SHA-256 instead of gitleaks-action, which has a proprietary EULA and wants a token that can comment. Dependabot won't bump GITLEAKS_VERSION; update it by hand.
+- 2026-11-29 · Starter trimmed: TanStack devtools, the typography plugin, the theme toggle (and its inline script), Google Fonts import, demo header/footer/about route removed (B11). routeTree.gen.ts and worker-configuration.d.ts are committed so typecheck works before a build.
+- 2026-11-29 · Route A chosen for the first deploy: Wayne runs npm run deploy locally, then connects Workers Builds.
+- 2026-11-29 · Spec fix (Step 1 item 10): the dashboard section is Settings → Builds, with Production and Previews Base tabs; Preview builds are switched on under Previews Base. Builds uses an auto-created API token (BBW-TOKEN); its scope gets checked against S9 in Step 7.

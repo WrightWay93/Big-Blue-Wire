@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "big-blue-wire",
+  "main": "@tanstack/react-start/server-entry",
+  // Set to the day Step 1 ran (PROJECT_START §7, Step 1).
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "upload_source_maps": true,
+  // Previews inherit nothing from the top level. The block is required, even empty.
+  // Repeat every binding and var here; crons never go here (PROJECT_START §8.1).
+  "previews": {}
+}
