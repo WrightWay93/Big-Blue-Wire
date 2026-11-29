@@ -9,8 +9,20 @@ Every story, rumor, score, injury and date comes from a live source and updates 
 - **Decisions:** [`docs/decisions.md`](docs/decisions.md)
 - **Reporting a security problem:** [`SECURITY.md`](SECURITY.md)
 
-How to run, test, preview and deploy is added in Step 1 and completed in Step 7.
-
 ## License
 
 [MIT](LICENSE)
+
+## Develop
+
+Node 24 (see `.nvmrc`).
+
+```bash
+npm ci
+npm run dev        # http://localhost:3000
+npm run lint
+npm run typecheck
+npm test
+npm run build
+BASE_URL=<url> npm run e2e
+```
