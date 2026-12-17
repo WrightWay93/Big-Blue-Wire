@@ -1,6 +1,14 @@
-/* Big Blue Wire design tokens (PROJECT_START §6.3). Fonts are self-hosted in Step 2 (P7);
-   until then the fallback stacks apply. */
+/* Big Blue Wire design tokens (PROJECT_START §6.3). */
 @import "tailwindcss";
+
+/* Self-hosted fonts, Latin subset only (P7). The display face's 500 weight is preloaded in __root.tsx. */
+@import "@fontsource/barlow-condensed/latin-500.css";
+@import "@fontsource/barlow-condensed/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource/source-sans-3/latin-400.css";
+@import "@fontsource/source-sans-3/latin-400-italic.css";
+@import "@fontsource/source-sans-3/latin-600.css";
+@import "@fontsource/source-sans-3/latin-700.css";
 
 @theme {
   --color-*: initial;            /* drop Tailwind's default palette: only these tokens exist (B11) */
@@ -20,4 +28,13 @@
 }
 
 html, body { background: var(--color-paper); color: var(--color-ink); }
-button, [role="button"] { cursor: pointer; }  /* v0: buttons show a pointer (Tailwind v4 dropped it) */
+button, [role="button"], summary { cursor: pointer; }  /* v0: buttons show a pointer (Tailwind v4 dropped it) */
+
+.ticker { overflow: hidden; background: var(--color-navy); color: var(--color-on-navy); }
+.ticker-track { display: flex; width: max-content; animation: ticker 42s linear infinite; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; width: auto; flex-wrap: wrap; }
+  .ticker-track [data-clone] { display: none; }   /* the loop copy (C9) would otherwise show twice */
+}

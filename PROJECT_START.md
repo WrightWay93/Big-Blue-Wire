@@ -155,6 +155,7 @@ v0's exact calls, from the sources PDF:
 | The Wire is the full current list (build record §09) | **Changed Nov 28, 2026 (Wayne):** The Wire shows the stories not already on the front; `/news` keeps the full list (R3) |
 | "The ZIP stays on the device" (build record §07) | **Changed Nov 28, 2026 (Wayne):** the ZIP is saved only on the device and looked up once through the Worker in a POST body, never logged or stored (B16, S7) |
 | The feed's injury comment is shown, truncated | **Changed Nov 28, 2026 (Wayne):** status, body part and note date only; the comment still feeds the practice grid (§6.5) |
+| v0's front: lede, then a three-cell scoreboard further down (build record; §6.4 as first written) | **Changed Dec 17, 2026 (Wayne):** the game-day board layout. The next or live game is a full-width navy board right under the header (matchup, kickoff in ET/CT/PT, channel, venue, the lede sentence), with a strip for record and place, last game and rest. Stories follow, with the rumor rail and injuries beside them on wide screens. Same tokens, type and components (§6.3) |
 
 ### 3.5 v0's data board and the Nov 20 news pull
 
@@ -794,12 +795,12 @@ Also keep from v0: `max-w-6xl` page width, square corners, 1 px hairline grids (
 
 1. Ticker: record, next game, last result (decorative and aria-hidden; never a headline title)
 2. Header: wordmark, record badge, nav, search · disclaimer line under the nav · live bar ("Live wire · auto", updated time, Refresh; "delayed" with the time of the last good pull when not live)
-3. Lede sentence (switches to the game on game day)
+3. Game-day board (Dec 17, 2026, Wayne): a full-width navy band holding the next or live game as the headline, with the watch card's facts (kickoff in ET/CT/PT, channel, venue, rest) and the lede sentence under it; a strip below holds record and place · last game · rest. This is the scoreboard and the lede in one place (R1, R2). On a bye it shows the bye and the game after it; other phases follow §5.7
 4. "Since you left" (only when something moved; not repeated within the same sitting)
 5. Followed players, if any, with their latest story and "Disagrees" flags
-6. Scoreboard: record and place · next or live game, carrying the watch card · last game
+6. (merged into 3)
 7. Game file strip: projection bar and labeled line, kickoff forecast or "Indoors", form, listed-out counts → `/game`
-8. Lead story + 3 cards: the top of `rankStories()`, each with its outlet and "+N more"
+8. Lead story + 3 cards: the top of `rankStories()`, each with its outlet and "+N more"; on wide screens the rumor rail (9) and the injury list (11) sit beside them in a side column
 9. Rumor rail: rumor-topic stories with heat chips, not already shown → `/rumors`
 10. Division: NFC East (W-L-T, diff) and the path through the East
 11. Injuries: practice report for the next game (reserve players under the grid) · top 6 "Not right" by severity
