@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Hostile links</title>
+<entry><title>Giants story, javascript link</title><link href="javascript:alert(1)"/><updated>2026-12-01T15:00:00Z</updated></entry>
+<entry><title>Giants story, data link</title><link href="data:text/html;base64,PHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0Pg=="/><updated>2026-12-01T15:01:00Z</updated></entry>
+<entry><title>Giants story, look-alike host</title><link href="https://nypost.com.evil.example/giants"/><updated>2026-12-01T15:02:00Z</updated></entry>
+<entry><title>Giants story, hyphen look-alike</title><link href="https://evil-nypost.com/giants"/><updated>2026-12-01T15:03:00Z</updated></entry>
+<entry><title>Giants story, userinfo trick</title><link href="https://nypost.com@evil.example/giants"/><updated>2026-12-01T15:04:00Z</updated></entry>
+<entry><title>Giants story, other host</title><link href="http://evil.example/giants"/><updated>2026-12-01T15:05:00Z</updated></entry>
+<entry><title>Giants story, protocol-relative</title><link href="//evil.example/giants"/><updated>2026-12-01T15:06:00Z</updated></entry>
+<entry><title>Giants story, the real one</title><link href="http://nypost.com/2026/12/01/giants-real/?utm_source=rss&amp;utm_medium=feed"/><updated>2026-12-01T15:07:00Z</updated></entry>
+</feed>

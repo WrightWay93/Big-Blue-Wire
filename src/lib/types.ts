@@ -34,6 +34,7 @@ export type DeskSnapshot = {
 
 export type Game = {
   id: string; week: number; kind: "game" | "bye";
+  seasonType?: "pre" | "regular" | "post";  // from the feed; drives seasonPhase() (M1)
   kickoff?: string;                          // ISO UTC
   dateLocked: boolean;                       // false → "Date not locked"
   home?: boolean;
