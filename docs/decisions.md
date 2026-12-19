@@ -42,7 +42,7 @@ One dated line per decision. Newest last.
 - 2026-12-18 · Front-label copy (windows, rest, broadcast kinds) lives in copy.ts keyed by the helpers' return values (H3, H4).
 - 2026-12-19 · Injuries: ESPN's league-wide list is over 8 MB, past the 5 MB cap (S3), so it's dropped. The Giants' statuses come from the roster, game designations with body part for both teams from the game summary, and notes from the core API's per-injury records, fetched only for new ids (cap set in Step 4).
 - 2026-12-19 · Scoreboard dropped: odds, spread and total come from the summary's pickcenter, and live ticks from the core status and score endpoints (≈ 600 B together; P9).
-- 2026-12-19 · Weather geocoding by venue ZIP, not city name (H6 says city): "East Rutherford" also matches a Pennsylvania town; a ZIP is unambiguous and the result must list it. Proposed to Wayne as a PROJECT_START H6 edit.
+- 2026-12-19 · Weather geocoding by venue ZIP, not city name (H6 says city): "East Rutherford" also matches a Pennsylvania town; a ZIP is unambiguous and the result must list it. Approved by Wayne (keep game-day weather); PROJECT_START H6 and Step 3 updated.
 - 2026-12-19 · Indoor flag from ESPN's core venue record (the summary and schedule don't carry it); cached by venue id from Step 4.
 - 2026-12-19 · "Reliant Stadium" is the name on ESPN's own venue record 3891 in every endpoint. No other ESPN field has the current name and a hand table isn't allowed, so the desk shows ESPN's name. Open question for Wayne.
 - 2026-12-19 · ESPN news relevance counts distinct NFL team tags only (sportId 28); college team tags (Ole Miss, LSU) are ignored.
