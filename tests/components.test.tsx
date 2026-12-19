@@ -94,6 +94,22 @@ describe('external links', () => {
   })
 })
 
+describe('home-page links (Giants.com terms)', () => {
+  it('links to the home page, says so to screen readers, and shows what to search for', () => {
+    const title = '10 things to watch in Giants vs. Browns'
+    const lead = { outlet: 'Giants.com', title, url: 'https://www.giants.com/', searchFor: title, publishedAt: '2026-12-19T00:00:00Z' }
+    const html = renderToStaticMarkup(<StoryLink size="card" story={story({ lead })} />)
+    expect(html).toContain('href="https://www.giants.com/"')
+    expect(html).toContain('opens the Giants.com home page in a new tab')
+    expect(html).toContain('On the Giants.com home page, search for:')
+    expect(html).toContain(`<q class="font-semibold text-ink">${title}</q>`)
+  })
+
+  it('shows no hint for ordinary article links', () => {
+    expect(renderToStaticMarkup(<StoryLink size="row" story={story()} />)).not.toContain('search for')
+  })
+})
+
 describe('Ticker (C9, R10)', () => {
   it('renders the items once plus one aria-hidden clone', () => {
     const html = renderToStaticMarkup(<Ticker items={['A', 'B']} />)

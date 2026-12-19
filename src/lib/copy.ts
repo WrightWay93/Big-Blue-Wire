@@ -1,4 +1,6 @@
 // Every user-facing string lives here (CLAUDE.md, R7). Boilerplate is said once per block, not per item.
+import type { BroadcastKind } from './broadcast'
+import type { KickoffWindow, RestLabel } from './derive'
 import type { Participation, Topic } from './types'
 
 export const copy = {
@@ -15,6 +17,8 @@ export const copy = {
   stories: {
     opensOnSource: 'Opens on the source. The article stays there.',
     opensOn: (outlet: string) => `opens on ${outlet} in a new tab`,
+    opensHome: (outlet: string) => `opens the ${outlet} home page in a new tab`,
+    searchFor: (outlet: string) => `On the ${outlet} home page, search for:`,
     paywall: 'Subscriber',
     video: 'Video',
     moreCoverage: (n: number) => `+${n} more`,
@@ -40,6 +44,29 @@ export const copy = {
     at: (name: string) => `at ${name}`,
     dateNotLocked: 'Date not locked',
     channelNotPosted: 'Channel not posted',
+    window: {
+      early: 'Early window',
+      late: 'Late window',
+      'sunday-night': 'Sunday night',
+      'monday-night': 'Monday night',
+      'thursday-night': 'Thursday night',
+      saturday: 'Saturday',
+      friday: 'Friday',
+      international: 'International',
+    } satisfies Record<KickoffWindow, string>,
+    rest: {
+      'short-week': 'Short week',
+      'off-the-bye': 'Off the bye',
+      'long-week': 'Long week',
+    } satisfies Record<RestLabel, string>,
+    broadcast: {
+      'local-cbs': 'Local CBS',
+      'local-fox': 'Local Fox',
+      'national-broadcast': 'National broadcast',
+      'national-cable': 'National cable',
+      streaming: 'Streaming',
+      unknown: 'Channel not posted',
+    } satisfies Record<BroadcastKind, string>,
     regionalNote: 'Regional window. Your local station, not a national cable slot.',
   },
   teamSheet: {

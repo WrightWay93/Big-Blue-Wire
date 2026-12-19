@@ -206,7 +206,7 @@ Counts come from the snapshots, the board and the sources PDF. The IDs are used 
 | H3 | TV explainer sentences per broadcast type | `broadcastKind()` plus one copy table: Local CBS, Local Fox, national broadcast, national cable, streaming |
 | H4 | Kickoff window labels | `kickoffWindow()` from the Eastern time and weekday |
 | H5 | "EST · CST · PST" labels | `Intl.DateTimeFormat` per zone with `timeZoneName: "short"`, so September games read EDT, CDT, PDT |
-| H6 | Venue facts: surface ("Turf"), roof, coordinates for weather. v0's board calls the Texans' stadium "Reliant Stadium" (NRG Stadium since 2014) | No hand table. Venue name, city and indoor and grass flags come from the ESPN event; weather coordinates come from geocoding the venue's city once with Open-Meteo's free geocoding API, cached in D1. Step 3 finds which field produced "Reliant Stadium" and uses the current one |
+| H6 | Venue facts: surface ("Turf"), roof, coordinates for weather. v0's board calls the Texans' stadium "Reliant Stadium" (NRG Stadium since 2014) | No hand table. Venue name, city, ZIP and grass flag come from the ESPN event, and the indoor flag from ESPN's core venue record. Weather coordinates come from geocoding the venue's ZIP (not its city, which can match another state) once with Open-Meteo's free geocoding API, cached in D1. Step 3 found "Reliant Stadium" is the name on ESPN's own venue record; the desk shows ESPN's name (Wayne, Dec 19, 2026) |
 | H7 | The TV market book | `src/data/markets.json`, the one hand-kept table. Cover all 32 clubs' home markets once (plus any Wayne adds), so it never needs a seasonal edit; touch it only if a station changes networks. Port v0's book from `v0-src/` if present |
 | H8 | Practice-day rules explained in prose | `practiceDays(kickoff)` and `currentPracticeDay(kickoff, now)`. Sunday game → Wed–Fri, Thursday game → Mon–Wed (v0); confirm Monday and Saturday games against a real report |
 | H9 | PWA manifest and icons served from `/__grok/…`; `og:image` is an absolute URL on the Grok sandbox host | Own `public/manifest.webmanifest`, icons and `og.png`. Absolute URLs come from the request origin |
@@ -991,7 +991,7 @@ Steps 0–5 are the core rebuild, Step 6 finishes v0 parity, and Step 7 launches
    - Candidates for the live line (verify them): `https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/{eventId}/competitions/{eventId}/status` and `…/competitors/{teamId}/score`.
    - If one of v0's calls fails, the core API has team-level alternates for injuries, depth charts and statistics (see the community endpoint list in §11).
    - No public pregame inactives endpoint is known, and event-roster flags (`active`, `didNotPlay`) aren't reliable for injury status. That's why v0 reads inactives from injury notes.
-3. **Weather and venues:** Open-Meteo's forecast API by coordinates, and its geocoding API once per venue city (H6). No key needed; check the terms. Outdoor venues only, inside the forecast window.
+3. **Weather and venues:** Open-Meteo's forecast API by coordinates, and its geocoding API once per venue ZIP (H6). No key needed; check the terms. Outdoor venues only, inside the forecast window.
 4. **Outlet feeds:** for each candidate in §5.5:
    - Fetch it and record the format, item count and whether every item is Giants coverage.
    - Check the outlet's terms and robots.txt for this use.

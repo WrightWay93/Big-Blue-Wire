@@ -42,8 +42,19 @@ function OutletLink({
     <a href={href} target="_blank" rel="noreferrer" className={className}>
       {children}
       {arrow ? <ArrowUpRight aria-hidden="true" className="ml-1 inline size-[0.6em] align-baseline" /> : null}
-      <span className="sr-only"> ({copy.stories.opensOn(item.outlet)})</span>
+      <span className="sr-only">
+        {' '}({item.searchFor ? copy.stories.opensHome(item.outlet) : copy.stories.opensOn(item.outlet)})
+      </span>
     </a>
+  )
+}
+
+/** For outlets that allow home-page links only (Giants.com): what to search for once there. */
+function SearchHint({ item }: { item: StoryItem }) {
+  return (
+    <p className="mt-1 text-sm text-muted">
+      {copy.stories.searchFor(item.outlet)} <q className="font-semibold text-ink">{item.searchFor}</q>
+    </p>
   )
 }
 
@@ -72,6 +83,7 @@ export function StoryLink({
           {story.lead.title}
         </OutletLink>
       </H>
+      {story.lead.searchFor ? <SearchHint item={story.lead} /> : null}
       <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
         <span className="font-semibold text-ink">{story.lead.outlet}</span>
         {story.video ? (
@@ -89,7 +101,7 @@ export function StoryLink({
             </summary>
             <ul aria-label={copy.stories.coverageLabel} className="mb-2 space-y-1">
               {story.coverage.map((item) => (
-                <li key={item.url}>
+                <li key={`${item.url} ${item.title}`}>
                   <OutletLink
                     item={item}
                     className="inline-flex min-h-11 items-center gap-1 text-ink underline-offset-2 outline-red outline-offset-2 hover:text-red hover:underline focus-visible:outline-2"
@@ -97,6 +109,7 @@ export function StoryLink({
                     <span className="font-semibold">{item.outlet}</span>
                     <span>· {item.title}</span>
                   </OutletLink>
+                  {item.searchFor ? <SearchHint item={item} /> : null}
                 </li>
               ))}
             </ul>

@@ -34,6 +34,7 @@ export type DeskSnapshot = {
 
 export type Game = {
   id: string; week: number; kind: "game" | "bye";
+  seasonType?: "pre" | "regular" | "post";  // from the feed; drives seasonPhase() (M1)
   kickoff?: string;                          // ISO UTC
   dateLocked: boolean;                       // false → "Date not locked"
   home?: boolean;
@@ -63,7 +64,8 @@ export type TeamRates = {
 export type StoryItem = {                    // titles only: no description, no image (legal pass)
   outlet: string;                            // display name, e.g. "ESPN"
   title: string;
-  url: string;                               // canonical, https
+  url: string;                               // canonical, https; the outlet's home page when searchFor is set
+  searchFor?: string;                        // the outlet allows home-page links only: the reader searches there for this
   publishedAt: string;                       // ISO UTC
 };
 
