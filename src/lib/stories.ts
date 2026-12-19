@@ -40,10 +40,9 @@ export function words(title: string): string[] {
     .filter(Boolean)
 }
 
-const has = (title: string, phrase: string) => {
-  const t = ` ${words(title).join(' ')} `
-  return t.includes(` ${words(phrase).join(' ')} `)
-}
+// Hyphens split words here, so "Giants-Browns" names the Giants and "Robertson-Harris" still matches itself.
+const spaced = (s: string) => words(s).join(' ').replace(/-/g, ' ')
+const has = (title: string, phrase: string) => ` ${spaced(title)} `.includes(` ${spaced(phrase)} `)
 
 // ---------- isGiantsStory (B14) ----------
 

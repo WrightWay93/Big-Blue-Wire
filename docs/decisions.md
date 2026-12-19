@@ -40,3 +40,12 @@ One dated line per decision. Newest last.
 - 2026-12-18 · Relevance: a unique roster surname counts unless a different Title-case first name sits right before it or it's on a stoplist of common surnames and English words (e.g. Reader, Hood, Black). A coach counts by full name only. Non-NFL Giants (San Francisco, Yomiuri) are dropped unless the NFL club is also named.
 - 2026-12-18 · Practice days: three report days ending the day before a Thursday game and two days before any other (Sun → Wed–Fri, Thu → Mon–Wed, Mon → Thu–Sat). Saturday and Monday still to confirm against a real report (H8).
 - 2026-12-18 · Front-label copy (windows, rest, broadcast kinds) lives in copy.ts keyed by the helpers' return values (H3, H4).
+- 2026-12-19 · Injuries: ESPN's league-wide list is over 8 MB, past the 5 MB cap (S3), so it's dropped. The Giants' statuses come from the roster, game designations with body part for both teams from the game summary, and notes from the core API's per-injury records, fetched only for new ids (cap set in Step 4).
+- 2026-12-19 · Scoreboard dropped: odds, spread and total come from the summary's pickcenter, and live ticks from the core status and score endpoints (≈ 600 B together; P9).
+- 2026-12-19 · Weather geocoding by venue ZIP, not city name (H6 says city): "East Rutherford" also matches a Pennsylvania town; a ZIP is unambiguous and the result must list it. Proposed to Wayne as a PROJECT_START H6 edit.
+- 2026-12-19 · Indoor flag from ESPN's core venue record (the summary and schedule don't carry it); cached by venue id from Step 4.
+- 2026-12-19 · "Reliant Stadium" is the name on ESPN's own venue record 3891 in every endpoint. No other ESPN field has the current name and a hand table isn't allowed, so the desk shows ESPN's name. Open question for Wayne.
+- 2026-12-19 · ESPN news relevance counts distinct NFL team tags only (sportId 28); college team tags (Ole Miss, LSU) are ignored.
+- 2026-12-19 · Name matching treats hyphens as word breaks, so "Giants-Browns" names the Giants (found on the NY Post feed).
+- 2026-12-19 · Open-Meteo is CC BY 4.0: Step 5 adds the credit on /about and in the game file.
+- 2026-12-19 · Every outlet but ESPN stays disabled pending Wayne: Giants.com terms need written permission for deep links; NY Post terms bar third-party display; NYT robots disallows the feed path; nj.com, Big Blue View and PFR terms couldn't be read; Giants Wire refuses (402); SI has no Giants feed. Scopes set from the captures: giants-com and bigblueview team; nypost, njcom, nyt and pfr mixed.
