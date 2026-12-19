@@ -4,9 +4,9 @@ import { describe, expect, it } from 'vitest'
 import { DIVISION, TEAM } from '#/config/team'
 import { SOURCES, sourceById } from '#/config/sources'
 import { canonicalUrl, isGiantsStory } from '#/lib/stories'
-import { allowedLink, sanitizeTitle } from '#/server/security/sanitize'
+import { allowedLink, decodeEntities, sanitizeTitle, TITLE_MAX } from '#/server/security/sanitize'
 import * as E from '#/server/sources/espn'
-import { parseFeed } from '#/server/sources/feeds'
+import { parseFeed, toStoryItem } from '#/server/sources/feeds'
 import { forecastUrl, gameWeather, geocodeUrl, normalizeGeocode } from '#/server/sources/weather'
 
 const fx = (f: string) => readFileSync(new URL(`../fixtures/${f}`, import.meta.url), 'utf8')
@@ -250,7 +250,48 @@ describe('outlet feeds captured 2026-12-19', () => {
     expect(keep).toHaveLength(kept)
   })
 
-  it('leaves every outlet but ESPN disabled until its terms are cleared', () => {
-    expect(SOURCES.filter((s) => s.enabled).map((s) => s.id)).toEqual(['espn-news'])
+  it('enables only ESPN and Giants.com; the rest wait on their terms', () => {
+    expect(SOURCES.filter((s) => s.enabled).map((s) => s.id)).toEqual(['espn-news', 'giants-com'])
+    expect(sourceById('nypost')!.enabled).toBe(false)
+  })
+})
+
+describe('Giants.com: home-page links, titles unedited (its terms)', () => {
+  const src = sourceById('giants-com')!
+  const f = parseFeed(fx('feeds/giants-com.xml'))
+  if (!f.ok) throw new Error(f.error)
+  const out = f.items.map((r) => ({ raw: r, got: toStoryItem(src, r) }))
+
+  it('links every item to the home page and says what to search for', () => {
+    expect(src.link).toBe('home')
+    for (const { got } of out) {
+      if (!got) continue
+      expect(got.item.url).toBe('https://www.giants.com/')
+      expect(got.item.searchFor).toBe(got.item.title)
+      expect(got.item.outlet).toBe('Giants.com')
+      expect(new URL(got.key).host).toBe('www.giants.com')   // the article link: a grouping key only
+    }
+  })
+
+  it('shows each title exactly as the feed gives it, entities decoded and nothing else', () => {
+    const kept = out.filter((o) => o.got)
+    expect(kept.length).toBe(f.items.length)   // this capture needs no changes, so nothing is skipped
+    for (const { raw, got } of kept) expect(got!.item.title).toBe(decodeEntities(raw.title).replace(/\s+/g, ' ').trim())
+    expect(kept.some((o) => o.got!.item.title.startsWith('📸 '))).toBe(true)   // emoji kept as published
+  })
+
+  it('skips an item instead of altering its title', () => {
+    const base = { link: 'https://www.giants.com/news/x', publishedAt: '2026-12-19T00:00:00.000Z', categories: [] }
+    expect(toStoryItem(src, { ...base, title: 'Giants <b>win</b>' })).toBeNull()
+    expect(toStoryItem(src, { ...base, title: 'Giants\u202Ewin' })).toBeNull()
+    expect(toStoryItem(src, { ...base, title: 'G'.repeat(TITLE_MAX + 1) })).toBeNull()
+    expect(toStoryItem(src, { ...base, title: 'Giants &amp; Browns' })!.item.title).toBe('Giants & Browns')
+    expect(toStoryItem(src, { ...base, link: 'https://evil.example/news/x', title: 'Giants' })).toBeNull()
+  })
+
+  it('leaves article-link sources linking to the article', () => {
+    const espn = sourceById('pfr')!
+    const got = toStoryItem(espn, { title: 'Giants <i>sign</i> CB', link: 'https://www.profootballrumors.com/2026/12/x?utm_source=rss', publishedAt: '2026-12-19T00:00:00.000Z', categories: [] })!
+    expect(got.item).toEqual({ outlet: 'Pro Football Rumors', title: 'Giants sign CB', url: 'https://www.profootballrumors.com/2026/12/x', publishedAt: '2026-12-19T00:00:00.000Z' })
   })
 })

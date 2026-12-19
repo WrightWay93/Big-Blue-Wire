@@ -49,3 +49,6 @@ One dated line per decision. Newest last.
 - 2026-12-19 · Name matching treats hyphens as word breaks, so "Giants-Browns" names the Giants (found on the NY Post feed).
 - 2026-12-19 · Open-Meteo is CC BY 4.0: Step 5 adds the credit on /about and in the game file.
 - 2026-12-19 · Every outlet but ESPN stays disabled pending Wayne: Giants.com terms need written permission for deep links; NY Post terms bar third-party display; NYT robots disallows the feed path; nj.com, Big Blue View and PFR terms couldn't be read; Giants Wire refuses (402); SI has no Giants feed. Scopes set from the captures: giants-com and bigblueview team; nypost, njcom, nyt and pfr mixed.
+- 2026-12-19 · Giants.com enabled (Wayne): its terms allow home-page links only and forbid editing its content. Headlines link to https://www.giants.com/ with "On the Giants.com home page, search for:" and the headline; titles are shown verbatim, and an item whose title would need any change beyond entity decoding is skipped (verbatimTitle()). New SourceConfig field link: 'article' | 'home'; StoryItem gains searchFor. The article link is kept only as the grouping key.
+- 2026-12-19 · NY Post stays disabled (Wayne).
+- 2026-12-19 · "Reliant Stadium": show ESPN's name (Wayne).

@@ -1,7 +1,10 @@
 // One parser for RSS 2.0 and Atom. Reads only title, link, date, author and categories;
 // descriptions, full text and images are ignored even when present (§5.5, legal pass).
 import { XMLParser } from 'fast-xml-parser'
-import { decodeEntities } from '../security/sanitize'
+import { allowedLink, decodeEntities, sanitizeTitle, verbatimTitle } from '../security/sanitize'
+import type { SourceConfig } from '#/config/sources'
+import { canonicalUrl } from '#/lib/stories'
+import type { StoryItem } from '#/lib/types'
 
 export type RawFeedItem = {
   title: string            // raw; sanitizeTitle() runs in the pipeline
@@ -89,4 +92,23 @@ export function parseFeed(xml: string): FeedParse {
     return { ok: false, error: 'format' }
   }
   return { ok: true, items: items.filter((i) => i.title && i.link).slice(0, MAX_FEED_ITEMS) }
+}
+
+/**
+ * One feed item → what the desk shows, or null when it fails a rule. `key` is the canonical article
+ * link: used to spot duplicates and group stories, never shown. For a home-link source (Giants.com)
+ * the shown link is the outlet's home page and the reader is told to search for the unedited title.
+ */
+export function toStoryItem(src: SourceConfig, raw: RawFeedItem): { item: StoryItem; key: string } | null {
+  const key = allowedLink(canonicalUrl(raw.link) ?? '', src.allowedHosts)
+  if (!key || !raw.publishedAt) return null
+  if (src.link === 'home') {
+    const title = verbatimTitle(raw.title)
+    const home = allowedLink(src.homeUrl ?? '', src.allowedHosts)
+    if (!title || !home) return null
+    return { key, item: { outlet: src.name, title, url: home, searchFor: title, publishedAt: raw.publishedAt } }
+  }
+  const title = sanitizeTitle(raw.title)
+  if (!title) return null
+  return { key, item: { outlet: src.name, title, url: key, publishedAt: raw.publishedAt } }
 }

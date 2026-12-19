@@ -17,6 +17,8 @@ export const copy = {
   stories: {
     opensOnSource: 'Opens on the source. The article stays there.',
     opensOn: (outlet: string) => `opens on ${outlet} in a new tab`,
+    opensHome: (outlet: string) => `opens the ${outlet} home page in a new tab`,
+    searchFor: (outlet: string) => `On the ${outlet} home page, search for:`,
     paywall: 'Subscriber',
     video: 'Video',
     moreCoverage: (n: number) => `+${n} more`,

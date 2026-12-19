@@ -38,6 +38,18 @@ export function sanitizeTitle(raw: unknown): string {
   return s
 }
 
+/**
+ * For sources whose terms forbid editing (Giants.com): the title only if sanitizing changes nothing
+ * but entity decoding and spacing. Markup, hidden characters or a cut to TITLE_MAX → null, and the
+ * item is skipped rather than shown altered.
+ */
+export function verbatimTitle(raw: unknown): string | null {
+  if (typeof raw !== 'string') return null
+  const plain = decodeEntities(raw.replace(/<!\[CDATA\[|\]\]>/g, '')).replace(/\s+/g, ' ').trim()
+  const clean = sanitizeTitle(raw)
+  return clean && clean === plain ? clean : null
+}
+
 /** True when host is one of the hosts or a subdomain of one. "espn.com.evil.io" and "notespn.com" fail. */
 export function hostAllowed(host: string, allowed: readonly string[]): boolean {
   const h = host.toLowerCase().replace(/\.$/, '')
