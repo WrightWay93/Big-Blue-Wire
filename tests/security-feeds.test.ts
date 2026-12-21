@@ -136,7 +136,7 @@ describe('S3: safeFetch', () => {
   })
 
   it('reports HTTP errors and network failures as values', async () => {
-    expect(await safeFetch(target(), async () => respond('x', { status: 503 }))).toEqual({ ok: false, error: 'status', detail: '503' })
+    expect(await safeFetch(target(), async () => respond('x', { status: 503 }))).toEqual({ ok: false, error: 'status', detail: '503', retryAfterSec: 600 })
     expect(await safeFetch(target(), async () => { throw new TypeError('fail') })).toEqual({ ok: false, error: 'network', detail: 'TypeError' })
   })
 })

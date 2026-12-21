@@ -15,11 +15,38 @@ export type FetchTarget = {
   hosts: readonly string[]
   maxBytes: number
   timeoutMs?: number
+  /** Storage rule 7: conditional GET validators from the last good response. */
+  etag?: string | null
+  lastModified?: string | null
+  userAgent?: string
 }
 
+/** Storage rule 7: name the site and its /about page; no personal email. */
+export const USER_AGENT = 'BigBlueWire/1.0 (unofficial Giants news desk; +https://big-blue-wire.unrulyai93.workers.dev/about)'
+/** ESPN answers 403 to any User-Agent that contains a URL (checked 2026-12-21), so it gets the name only. */
+export const USER_AGENT_NO_URL = 'BigBlueWire/1.0 (unofficial Giants news desk)'
+
 export type FetchResult =
-  | { ok: true; text: string; url: string; bytes: number; status: number }
-  | { ok: false; error: 'bad-url' | 'host' | 'redirect' | 'status' | 'too-big' | 'timeout' | 'network'; detail?: string }
+  | {
+      ok: true; text: string; url: string; bytes: number; status: number
+      notModified: boolean; etag: string | null; lastModified: string | null
+    }
+  | {
+      ok: false; error: 'bad-url' | 'host' | 'redirect' | 'status' | 'too-big' | 'timeout' | 'network'; detail?: string
+      /** On 429 or 503: seconds to wait, from Retry-After (default 600). */
+      retryAfterSec?: number
+    }
+
+/** Retry-After as seconds (delta or HTTP date), clamped to 1 min – 6 h. */
+export function retryAfterSeconds(header: string | null, now = Date.now()): number {
+  let sec = 600
+  if (header) {
+    const n = Number(header)
+    if (Number.isFinite(n)) sec = n
+    else if (Number.isFinite(Date.parse(header))) sec = (Date.parse(header) - now) / 1000
+  }
+  return Math.min(6 * 3600, Math.max(60, Math.round(sec)))
+}
 
 type FetchFn = (input: string, init: RequestInit) => Promise<Response>
 
@@ -44,8 +71,17 @@ export async function safeFetch(target: FetchTarget, fetchFn: FetchFn = fetch): 
       const res = await fetchFn(url.href, {
         redirect: 'manual',
         signal: ctrl.signal,
-        headers: { accept: 'application/json, application/rss+xml, application/atom+xml, text/xml;q=0.9' },
+        headers: {
+          accept: 'application/json, application/rss+xml, application/atom+xml, text/xml;q=0.9',
+          'user-agent': target.userAgent ?? USER_AGENT,
+          ...(target.etag ? { 'if-none-match': target.etag } : {}),
+          ...(target.lastModified ? { 'if-modified-since': target.lastModified } : {}),
+        },
       })
+      if (res.status === 304) {
+        await res.body?.cancel()
+        return { ok: true, text: '', url: url.href, bytes: 0, status: 304, notModified: true, etag: target.etag ?? null, lastModified: target.lastModified ?? null }
+      }
       if (res.status >= 300 && res.status < 400) {
         await res.body?.cancel()
         const loc = res.headers.get('location')
@@ -57,7 +93,11 @@ export async function safeFetch(target: FetchTarget, fetchFn: FetchFn = fetch): 
       }
       if (!res.ok) {
         await res.body?.cancel()
-        return { ok: false, error: 'status', detail: String(res.status) }
+        const backoff = res.status === 429 || res.status === 503
+        return {
+          ok: false, error: 'status', detail: String(res.status),
+          ...(backoff ? { retryAfterSec: retryAfterSeconds(res.headers.get('retry-after')) } : {}),
+        }
       }
       const declared = Number(res.headers.get('content-length'))
       if (Number.isFinite(declared) && declared > target.maxBytes) {
@@ -66,7 +106,10 @@ export async function safeFetch(target: FetchTarget, fetchFn: FetchFn = fetch): 
       }
       const body = await readCapped(res, target.maxBytes)
       if (body === null) return { ok: false, error: 'too-big' }
-      return { ok: true, text: body.text, url: url.href, bytes: body.bytes, status: res.status }
+      return {
+        ok: true, text: body.text, url: url.href, bytes: body.bytes, status: res.status, notModified: false,
+        etag: res.headers.get('etag'), lastModified: res.headers.get('last-modified'),
+      }
     }
   } catch (e) {
     return ctrl.signal.aborted ? { ok: false, error: 'timeout' } : { ok: false, error: 'network', detail: (e as Error).name }

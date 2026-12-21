@@ -7,6 +7,31 @@ import type {
   DepthUnit, FormGame, Game, GameFile, Injury, LiveGame, Record3, RosterPlayer, StandingRow, TeamRates,
 } from '#/lib/types'
 
+// ---------- addresses (the only place ESPN URLs live; §6.5) ----------
+
+const SITE = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl'
+const CORE = 'https://sports.core.api.espn.com/v2/sports/football/leagues/nfl'
+const seg = (v: string) => encodeURIComponent(v)
+
+/** Hosts ESPN responses may come from (and redirect within). */
+export const ESPN_HOSTS = ['site.api.espn.com', 'sports.core.api.espn.com'] as const
+
+export const ESPN_URL = {
+  team: (abbr: string) => `${SITE}/teams/${seg(abbr)}`,
+  schedule: (teamId: string) => `${SITE}/teams/${seg(teamId)}/schedule`,
+  news: (abbr: string) => `${SITE}/news?team=${seg(abbr)}&limit=20`,
+  roster: (teamId: string) => `${SITE}/teams/${seg(teamId)}/roster`,
+  standings: () => 'https://site.api.espn.com/apis/v2/sports/football/nfl/standings',
+  statistics: (teamId: string) => `${SITE}/teams/${seg(teamId)}/statistics`,
+  depth: (teamId: string) => `${SITE}/teams/${seg(teamId)}/depthcharts`,
+  summary: (eventId: string) => `${SITE}/summary?event=${seg(eventId)}`,
+  injuryList: (teamId: string) => `${CORE}/teams/${seg(teamId)}/injuries?limit=100`,
+  injury: (athleteId: string, injuryId: string) => `${CORE}/athletes/${seg(athleteId)}/injuries/${seg(injuryId)}`,
+  venue: (venueId: string) => `${CORE}/venues/${seg(venueId)}`,
+  status: (eventId: string) => `${CORE}/events/${seg(eventId)}/competitions/${seg(eventId)}/status`,
+  score: (eventId: string, teamId: string) => `${CORE}/events/${seg(eventId)}/competitions/${seg(eventId)}/competitors/${seg(teamId)}/score`,
+}
+
 const id = z.union([z.string(), z.number()]).transform(String)
 const num = z.union([z.number(), z.string()]).transform((v) => Number(v)).pipe(z.number().finite())
 const iso = z.string().transform((s, ctx) => {
@@ -131,7 +156,8 @@ export function normalizeSchedule(json: unknown, teamId: string) {
         : undefined,
     }
   })
-  if (d.byeWeek && d.byeWeek > 0 && !games.some((g) => g.week === d.byeWeek)) {
+  // The bye joins only a real schedule: an empty events list must stay empty (storage rule 3 keeps the stored one).
+  if (games.length && d.byeWeek && d.byeWeek > 0 && !games.some((g) => g.week === d.byeWeek)) {
     games.push({ id: `bye-${d.season.year}-${d.byeWeek}`, week: d.byeWeek, kind: 'bye', seasonType: 'regular', dateLocked: true, networks: [] })
   }
   games.sort((a, b) => a.week - b.week)

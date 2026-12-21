@@ -8,6 +8,8 @@ Feed text is data, never markup: titles go through `sanitizeTitle()` (S1), links
 
 The terms aren't rechecked here: ESPN is v0's source, kept by the spec. Titles and links only; no descriptions or images.
 
+User-Agent (Step 4): ESPN answers 403 to a User-Agent that contains a URL, so ESPN calls send `BigBlueWire/1.0 (unofficial Giants news desk)`. Feeds and Open-Meteo get the full one with the /about URL (storage rule 7). Each feed request sends the stored `If-None-Match` and `If-Modified-Since`; a 429 or 503 sets `retry_until` from `Retry-After` (1 min to 6 h, default 10 min).
+
 | Call | Address | Size | Fields read | Status |
 |---|---|---|---|---|
 | Team | `site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg` | 21 KB | `team.id, abbreviation, displayName, record.items[0].stats` (wins, losses, ties), `nextEvent[0].id` | used: `normalizeTeam` |

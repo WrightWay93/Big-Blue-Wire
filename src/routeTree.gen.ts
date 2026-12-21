@@ -11,6 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as StyleguideRouteImport } from './routes/styleguide'
+import { Route as ApiDeskRouteImport } from './routes/api/desk'
+import { Route as ApiHealthRouteImport } from './routes/api/health'
+import { Route as ApiLiveRouteImport } from './routes/api/live'
+import { Route as ApiStoriesRouteImport } from './routes/api/stories'
+import { Route as ApiAdminRefreshRouteImport } from './routes/api/admin/refresh'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +27,98 @@ const StyleguideRoute = StyleguideRouteImport.update({
   path: '/styleguide',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiDeskRoute = ApiDeskRouteImport.update({
+  id: '/api/desk',
+  path: '/api/desk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiHealthRoute = ApiHealthRouteImport.update({
+  id: '/api/health',
+  path: '/api/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiLiveRoute = ApiLiveRouteImport.update({
+  id: '/api/live',
+  path: '/api/live',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiStoriesRoute = ApiStoriesRouteImport.update({
+  id: '/api/stories',
+  path: '/api/stories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminRefreshRoute = ApiAdminRefreshRouteImport.update({
+  id: '/api/admin/refresh',
+  path: '/api/admin/refresh',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/styleguide': typeof StyleguideRoute
+  '/api/desk': typeof ApiDeskRoute
+  '/api/health': typeof ApiHealthRoute
+  '/api/live': typeof ApiLiveRoute
+  '/api/stories': typeof ApiStoriesRoute
+  '/api/admin/refresh': typeof ApiAdminRefreshRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/styleguide': typeof StyleguideRoute
+  '/api/desk': typeof ApiDeskRoute
+  '/api/health': typeof ApiHealthRoute
+  '/api/live': typeof ApiLiveRoute
+  '/api/stories': typeof ApiStoriesRoute
+  '/api/admin/refresh': typeof ApiAdminRefreshRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/styleguide': typeof StyleguideRoute
+  '/api/desk': typeof ApiDeskRoute
+  '/api/health': typeof ApiHealthRoute
+  '/api/live': typeof ApiLiveRoute
+  '/api/stories': typeof ApiStoriesRoute
+  '/api/admin/refresh': typeof ApiAdminRefreshRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/styleguide'
+  fullPaths:
+    | '/'
+    | '/styleguide'
+    | '/api/desk'
+    | '/api/health'
+    | '/api/live'
+    | '/api/stories'
+    | '/api/admin/refresh'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/styleguide'
-  id: '__root__' | '/' | '/styleguide'
+  to:
+    | '/'
+    | '/styleguide'
+    | '/api/desk'
+    | '/api/health'
+    | '/api/live'
+    | '/api/stories'
+    | '/api/admin/refresh'
+  id:
+    | '__root__'
+    | '/'
+    | '/styleguide'
+    | '/api/desk'
+    | '/api/health'
+    | '/api/live'
+    | '/api/stories'
+    | '/api/admin/refresh'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   StyleguideRoute: typeof StyleguideRoute
+  ApiDeskRoute: typeof ApiDeskRoute
+  ApiHealthRoute: typeof ApiHealthRoute
+  ApiLiveRoute: typeof ApiLiveRoute
+  ApiStoriesRoute: typeof ApiStoriesRoute
+  ApiAdminRefreshRoute: typeof ApiAdminRefreshRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +137,52 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StyleguideRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/desk': {
+      id: '/api/desk'
+      path: '/api/desk'
+      fullPath: '/api/desk'
+      preLoaderRoute: typeof ApiDeskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/health': {
+      id: '/api/health'
+      path: '/api/health'
+      fullPath: '/api/health'
+      preLoaderRoute: typeof ApiHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/live': {
+      id: '/api/live'
+      path: '/api/live'
+      fullPath: '/api/live'
+      preLoaderRoute: typeof ApiLiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/stories': {
+      id: '/api/stories'
+      path: '/api/stories'
+      fullPath: '/api/stories'
+      preLoaderRoute: typeof ApiStoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/refresh': {
+      id: '/api/admin/refresh'
+      path: '/api/admin/refresh'
+      fullPath: '/api/admin/refresh'
+      preLoaderRoute: typeof ApiAdminRefreshRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   StyleguideRoute: StyleguideRoute,
+  ApiDeskRoute: ApiDeskRoute,
+  ApiHealthRoute: ApiHealthRoute,
+  ApiLiveRoute: ApiLiveRoute,
+  ApiStoriesRoute: ApiStoriesRoute,
+  ApiAdminRefreshRoute: ApiAdminRefreshRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
