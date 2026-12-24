@@ -73,3 +73,6 @@ export const SOURCES: SourceConfig[] = [
 ]
 
 export const sourceById = (id: string): SourceConfig | undefined => SOURCES.find((s) => s.id === id)
+
+/** A story item's tier, by source id or display name (story items carry the display name). */
+export const tierOfOutlet = (outlet: string): Tier => SOURCES.find((s) => s.id === outlet || s.name === outlet)?.tier ?? 'blog'
